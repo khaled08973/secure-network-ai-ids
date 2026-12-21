@@ -1,0 +1,38 @@
+session,scenario,action,time,note
+S1,normal,start,2026-12-09T01:54:13.685,
+S1,normal,start,2026-12-09T01:54:55.183,
+S1,normal,end,2026-12-09T01:57:17.794,
+S1,rogue_pc,start,2026-12-09T01:57:35.287,
+S1,rogue_pc,end,2026-12-09T02:00:58.182,
+S1,rogue_switch,start,2026-12-09T02:01:19.454,
+S1,rogue_switch,end,2026-12-09T02:14:05.604,
+S2,normal,start,2026-12-11T03:59:21.452,
+S2,normal,end,2026-12-11T04:04:49.713,
+S2,rogue_pc,start,2026-12-11T04:06:50.663,
+S2,rogue_pc,end,2026-12-11T04:15:31.062,
+S2,rogue_switch,start,2026-12-11T04:18:52.019,no port-security
+S2,rogue_switch,end,2026-12-11T04:27:48.448,
+S3,normal,start,2026-12-11T04:50:26.677,
+S3,normal,end,2026-12-11T04:55:28.308,
+S3,rogue_pc,start,2026-12-11T04:56:13.960,
+S3,rogue_pc,end,2026-12-11T04:58:45.269,
+S3,rogue_switch,start,2026-12-11T05:00:15.119,no port-security
+S3,rogue_switch,end,2026-12-11T05:05:53.654,
+S4,normal,start,2026-12-11T05:08:52.260,
+S4,normal,end,2026-12-11T05:12:50.034,
+S4,rogue_pc,start,2026-12-11T05:13:08.727,
+S4,rogue_pc,end,2026-12-11T05:15:20.566,
+S4,rogue_switch,start,2026-12-11T05:16:38.112,no port-security
+S4,rogue_switch,end,2026-12-11T05:20:38.487,
+S5,normal,start,2026-12-11T05:55:18.455,
+S5,normal,end,2026-12-11T06:02:56.115,
+S5,rogue_pc,start,2026-12-11T06:03:22.858,
+S5,rogue_pc,end,2026-12-11T06:08:07.723,
+S5,rogue_switch,start,2026-12-11T06:10:45.618,no port-security
+S5,rogue_switch,end,2026-12-11T06:21:35.819,
+S6,normal,start,2026-12-11T07:15:32.462,
+S6,normal,end,2026-12-11T07:17:37.925,
+S6,rogue_pc,start,2026-12-11T07:18:04.720,
+S6,rogue_pc,end,2026-12-11T07:25:49.479,
+S6,rogue_switch,start,2026-12-11T07:26:27.741,no port-security
+S6,rogue_switch,end,2026-12-11T07:31:37.049,

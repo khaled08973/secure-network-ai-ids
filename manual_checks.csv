@@ -1,0 +1,19 @@
+id,area,device,command,observed,status,evidence
+N1,Connectivity (same LAN),PC1,ping 192.168.10.11 (PC2),"4 sent, 4 received, 0% loss",PASS,screenshot
+N2,Connectivity (site to site over VPN),PC1,ping 192.168.20.20 (PC4),"4 sent, 4 received, 0% loss, TTL 126",PASS,screenshot
+N3,Path (VPN),PC1,tracert 192.168.20.20,"3 hops: 192.168.10.1 -> 10.2.2.1 -> 192.168.20.20; the ISP router is not listed, consistent with the traffic crossing the R1-R2 IPsec tunnel",PASS,screenshot
+N4,Connectivity to servers,PC1,ping 192.168.10.20 (Syslog-NTP-AAA),"4 sent, 4 received, 0% loss",PASS,screenshot
+N5,Switch security (Port Security),SW1,show port-security,"Fa0/1, Fa0/2, Fa0/3: max 1 MAC, 1 learned, 0 violations, action Restrict",PASS,screenshot
+N6,Switch security (BPDU Guard),SW2,show running-config | include bpduguard,"spanning-tree bpduguard enable on 2 interfaces",PASS,screenshot
+N7,Syslog,SW1,show logging,"Syslog logging enabled; trap level informational; logging to 192.168.10.20 (udp 514), link up; 120 message lines logged",PASS,screenshot
+N8,Syslog timestamps,SW1,show logging (buffer),"messages carry date + millisecond timestamps (e.g. *Dec 09 22:15:23.1515 LINK-5-CHANGED Fa0/1 up)",PASS,screenshot
+N9,NTP,R1,show ntp status,"Clock is synchronized, stratum 2, reference 192.168.10.20",PASS,screenshot
+N10,AAA (RADIUS),R1,console login,"User Access Verification accepted miu-admin (RADIUS account on 192.168.10.20)",PASS,screenshot
+N11,NTP,SW2,show clock + show ntp status,"Clock is synchronized, stratum 2, reference 192.168.10.20",PASS,screenshot
+N12,NTP (troubleshooting),SW1,show ntp status / ping 192.168.10.20 / re-apply ntp server,"Before: unsynchronized, stratum 16, never updated although 'ntp server 192.168.10.20' was configured and ping 192.168.10.20 succeeded (5/5). Fix: no ntp server 192.168.10.20 + ntp server 192.168.10.20, waited about 1 min. After: synchronized, stratum 2, reference 192.168.10.20",FIXED,screenshot
+N13,Rogue PC test (S6),SW1,show port-security int fa0/1 (Rogue PC connected),"Secure-up, Restrict, violation count 4, last source MAC 0002.16D0.7418 (Rogue PC)",PASS,screenshot
+N14,Recovery after Rogue PC (S6),PC1,ping 192.168.10.20 after PC1 was reconnected to SW1 Fa0/1,"4 sent, 4 received, 0% loss",PASS,screenshot
+N15,Rogue Switch test (S6),SW2,show interfaces fa0/3 (Rogue Switch connected),"FastEthernet0/3 is down, line protocol is down (err-disabled)",PASS,screenshot
+N16,Recovery after Rogue Switch (S6),SW2,switchport port-security + shutdown / no shutdown + show port-security int fa0/3,"Enabled, Secure-up, Restrict, sticky MAC 0050.0F46.4DAC (PC4), 0 violations",PASS,screenshot
+N17,Recovery after Rogue Switch (S6),PC4,ping 192.168.10.10 (PC1) after PC4 was reconnected,"4 sent, 4 received, 0% loss, TTL 126",PASS,screenshot
+N18,Operator note (S6),SW2,CLI,"Commands typed at the privileged prompt instead of config mode made IOS treat 'shutdown' as a host name (DNS lookup 'Translating shutdown'); aborted with Ctrl+Shift+6 and re-entered in config mode. Suggestion: 'no ip domain-lookup' on the switches",INFO,screenshot

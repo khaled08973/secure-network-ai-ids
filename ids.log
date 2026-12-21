@@ -1,0 +1,100 @@
+2026-12-11 05:49:50,331 first run: 408 existing records marked as history (use --from-start to score them)
+2026-12-11 05:49:50,331 IDS ready | model trained 2026-12-11T05:39:39 on S1,S2,S3,S4 | threshold 0.50 | already processed 408
+2026-12-11 05:50:20,643 Ctrl+C received
+2026-12-11 05:50:20,648 IDS stopped | processed=0 alerts=0 repeats_suppressed=0
+2026-12-11 05:50:28,862 IDS ready | model trained 2026-12-11T05:39:39 on S1,S2,S3,S4 | threshold 0.50 | already processed 408
+2026-12-11 05:57:18,727 ok                     SW1  SYS-CONFIG_I                     score=0.00 | %SYS-5-CONFIG_I: Configured from console by console
+2026-12-11 05:57:31,241 ok                     SW1  SYS-CONFIG_I                     score=0.00 | %SYS-5-CONFIG_I: Configured from console by console
+2026-12-11 05:58:19,486 ok                     SW1  LINK-CHANGED                     score=0.00 | %LINK-5-CHANGED: Interface FastEthernet0/3, changed state to administr
+2026-12-11 05:58:19,487 ok                     SW1  LINEPROTO-UPDOWN                 score=0.01 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/3, chang
+2026-12-11 05:58:23,838 ok                     SW1  LINK-CHANGED                     score=0.00 | %LINK-5-CHANGED: Interface FastEthernet0/3, changed state to up
+2026-12-11 05:58:23,839 ok                     SW1  LINEPROTO-UPDOWN                 score=0.00 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/3, chang
+2026-12-11 05:58:28,136 ok                     SW1  SYS-CONFIG_I                     score=0.00 | %SYS-5-CONFIG_I: Configured from console by console
+2026-12-11 05:58:58,962 ok                     SW2  LINK-CHANGED                     score=0.00 | %LINK-5-CHANGED: Interface FastEthernet0/1, changed state to administr
+2026-12-11 05:58:58,963 ok                     SW2  LINEPROTO-UPDOWN                 score=0.00 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, chang
+2026-12-11 05:59:05,361 ok                     SW2  LINK-CHANGED                     score=0.00 | %LINK-5-CHANGED: Interface FastEthernet0/1, changed state to up
+2026-12-11 05:59:05,362 ok                     SW2  LINEPROTO-UPDOWN                 score=0.00 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, chang
+2026-12-11 05:59:18,814 ok                     SW2  SYS-CONFIG_I                     score=0.02 | %SYS-5-CONFIG_I: Configured from console by console
+2026-12-11 06:01:31,211 ok                     SW1  SYS-CONFIG_I                     score=0.00 | %SYS-5-CONFIG_I: Configured from console by console
+2026-12-11 06:01:40,730 ok                     SW1  SYS-CONFIG_I                     score=0.00 | %SYS-5-CONFIG_I: Configured from console by console
+2026-12-11 06:01:54,189 ok                     SW1  LINK-CHANGED                     score=0.00 | %LINK-5-CHANGED: Interface FastEthernet0/3, changed state to administr
+2026-12-11 06:01:54,190 ok                     SW1  LINEPROTO-UPDOWN                 score=0.00 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/3, chang
+2026-12-11 06:02:00,609 ok                     SW1  LINK-CHANGED                     score=0.00 | %LINK-5-CHANGED: Interface FastEthernet0/3, changed state to up
+2026-12-11 06:02:00,610 ok                     SW1  LINEPROTO-UPDOWN                 score=0.00 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/3, chang
+2026-12-11 06:02:03,976 ok                     SW1  SYS-CONFIG_I                     score=0.00 | %SYS-5-CONFIG_I: Configured from console by console
+2026-12-11 06:02:20,475 ok                     SW2  LINK-CHANGED                     score=0.00 | %LINK-5-CHANGED: Interface FastEthernet0/1, changed state to administr
+2026-12-11 06:02:20,476 ok                     SW2  LINEPROTO-UPDOWN                 score=0.00 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, chang
+2026-12-11 06:02:25,863 ok                     SW2  LINK-CHANGED                     score=0.00 | %LINK-5-CHANGED: Interface FastEthernet0/1, changed state to up
+2026-12-11 06:02:25,864 ok                     SW2  LINEPROTO-UPDOWN                 score=0.00 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, chang
+2026-12-11 06:02:30,199 ok                     SW2  SYS-CONFIG_I                     score=0.00 | %SYS-5-CONFIG_I: Configured from console by console
+2026-12-11 06:04:42,724 ok                     SW1  LINK-UPDOWN                      score=0.23 | %LINK-3-UPDOWN: Interface FastEthernet0/1, changed state to down
+2026-12-11 06:04:42,725 ok                     SW1  LINEPROTO-UPDOWN                 score=0.00 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, chang
+2026-12-11 06:04:48,092 ok                     SW1  LINK-CHANGED                     score=0.00 | %LINK-5-CHANGED: Interface FastEthernet0/1, changed state to up
+2026-12-11 06:04:48,093 ok                     SW1  LINEPROTO-UPDOWN                 score=0.00 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, chang
+2026-12-11 06:05:21,930 ALERT HIGH             SW1  PORT_SECURITY-PSECURE_VIOLATION  score=0.98 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, cause
+2026-12-11 06:05:28,442 repeat (no new alert)  SW1  PORT_SECURITY-PSECURE_VIOLATION  score=0.99 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, cause
+2026-12-11 06:05:34,805 repeat (no new alert)  SW1  PORT_SECURITY-PSECURE_VIOLATION  score=1.00 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, cause
+2026-12-11 06:05:42,232 repeat (no new alert)  SW1  PORT_SECURITY-PSECURE_VIOLATION  score=1.00 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, cause
+2026-12-11 06:10:30,841 ok                     SW2  SYS-CONFIG_I                     score=0.00 | %SYS-5-CONFIG_I: Configured from console by console
+2026-12-11 06:10:58,241 ok                     SW2  LINK-UPDOWN                      score=0.24 | %LINK-3-UPDOWN: Interface FastEthernet0/3, changed state to down
+2026-12-11 06:10:58,242 ok                     SW2  LINEPROTO-UPDOWN                 score=0.00 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/3, chang
+2026-12-11 06:11:18,549 ok                     SW1  LINK-UPDOWN                      score=0.23 | %LINK-3-UPDOWN: Interface FastEthernet0/1, changed state to down
+2026-12-11 06:11:18,549 ok                     SW1  LINEPROTO-UPDOWN                 score=0.00 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, chang
+2026-12-11 06:13:15,772 ok                     SW2  LINK-CHANGED                     score=0.00 | %LINK-5-CHANGED: Interface FastEthernet0/3, changed state to up
+2026-12-11 06:13:15,773 ok                     SW2  LINEPROTO-UPDOWN                 score=0.00 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/3, chang
+2026-12-11 06:14:04,256 ok                     SW2  LINK-UPDOWN                      score=0.23 | %LINK-3-UPDOWN: Interface FastEthernet0/3, changed state to down
+2026-12-11 06:14:04,256 ok                     SW2  LINEPROTO-UPDOWN                 score=0.00 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/3, chang
+2026-12-11 06:15:46,415 ok                     SW2  LINK-CHANGED                     score=0.00 | %LINK-5-CHANGED: Interface FastEthernet0/3, changed state to up
+2026-12-11 06:15:46,416 ok                     SW2  LINEPROTO-UPDOWN                 score=0.00 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/3, chang
+2026-12-11 06:15:48,517 ALERT HIGH             SW2  SPANTREE-BLOCK_BPDUGUARD         score=0.89 | %SPANTREE-2-BLOCK_BPDUGUARD: Received BPDU on port FastEthernet0/3 wit
+2026-12-11 06:15:48,518 ALERT HIGH             SW2  PM-ERR_DISABLE                   score=0.86 | %PM-4-ERR_DISABLE: bpduguard error detected on 0/3, putting 0/3 in err
+2026-12-11 06:15:50,712 ok                     SW2  LINK-CHANGED                     score=0.28 | %LINK-5-CHANGED: Interface FastEthernet0/3, changed state to administr
+2026-12-11 06:15:50,714 ok                     SW2  LINEPROTO-UPDOWN                 score=0.25 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/3, chang
+2026-12-11 06:20:54,483 ok                     SW2  LINK-CHANGED                     score=0.00 | %LINK-5-CHANGED: Interface FastEthernet0/3, changed state to up
+2026-12-11 06:20:54,484 ok                     SW2  LINEPROTO-UPDOWN                 score=0.00 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/3, chang
+2026-12-11 06:21:02,698 ok                     SW2  SYS-CONFIG_I                     score=0.00 | %SYS-5-CONFIG_I: Configured from console by console
+2026-12-11 06:22:22,648 Ctrl+C received
+2026-12-11 06:22:22,649 IDS stopped | processed=50 alerts=3 repeats_suppressed=3
+2026-12-11 06:22:32,209 IDS ready | model trained 2026-12-11T05:39:39 on S1,S2,S3,S4 | threshold 0.50 | already processed 458
+2026-12-11 06:23:04,647 Ctrl+C received
+2026-12-11 06:23:04,647 IDS stopped | processed=0 alerts=0 repeats_suppressed=0
+2026-12-11 06:56:53,915 IDS ready | model trained 2026-12-11T05:39:39 on S1,S2,S3,S4 | threshold 0.50 | already processed 458
+2026-12-11 06:56:54,063 ok                     SW1  LINK-CHANGED                     score=0.01 | %LINK-5-CHANGED: Interface FastEthernet0/1, changed state to up
+2026-12-11 06:56:54,063 ok                     SW1  LINEPROTO-UPDOWN                 score=0.01 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, chang
+2026-12-11 07:09:03,160 ok                     SW1  SYS-CONFIG_I                     score=0.00 | %SYS-5-CONFIG_I: Configured from console by console
+2026-12-11 07:16:07,866 ok                     SW1  LINK-CHANGED                     score=0.00 | %LINK-5-CHANGED: Interface FastEthernet0/3, changed state to administr
+2026-12-11 07:16:07,866 ok                     SW1  LINEPROTO-UPDOWN                 score=0.00 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/3, chang
+2026-12-11 07:16:14,987 ok                     SW1  LINK-CHANGED                     score=0.00 | %LINK-5-CHANGED: Interface FastEthernet0/3, changed state to up
+2026-12-11 07:16:14,987 ok                     SW1  LINEPROTO-UPDOWN                 score=0.00 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/3, chang
+2026-12-11 07:16:20,111 ok                     SW1  SYS-CONFIG_I                     score=0.01 | %SYS-5-CONFIG_I: Configured from console by console
+2026-12-11 07:17:09,599 ok                     SW2  LINK-CHANGED                     score=0.00 | %LINK-5-CHANGED: Interface FastEthernet0/1, changed state to administr
+2026-12-11 07:17:09,599 ok                     SW2  LINEPROTO-UPDOWN                 score=0.00 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, chang
+2026-12-11 07:17:16,740 ok                     SW2  LINK-CHANGED                     score=0.00 | %LINK-5-CHANGED: Interface FastEthernet0/1, changed state to up
+2026-12-11 07:17:16,740 ok                     SW2  LINEPROTO-UPDOWN                 score=0.00 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, chang
+2026-12-11 07:17:22,877 ok                     SW2  SYS-CONFIG_I                     score=0.02 | %SYS-5-CONFIG_I: Configured from console by console
+2026-12-11 07:23:22,929 ok                     SW1  LINK-UPDOWN                      score=0.23 | %LINK-3-UPDOWN: Interface FastEthernet0/1, changed state to down
+2026-12-11 07:23:22,930 ok                     SW1  LINEPROTO-UPDOWN                 score=0.00 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, chang
+2026-12-11 07:23:27,119 ok                     SW1  LINK-CHANGED                     score=0.00 | %LINK-5-CHANGED: Interface FastEthernet0/1, changed state to up
+2026-12-11 07:23:27,119 ok                     SW1  LINEPROTO-UPDOWN                 score=0.01 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, chang
+2026-12-11 07:23:52,437 ALERT HIGH             SW1  PORT_SECURITY-PSECURE_VIOLATION  score=0.98 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, cause
+2026-12-11 07:23:58,576 repeat (no new alert)  SW1  PORT_SECURITY-PSECURE_VIOLATION  score=1.00 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, cause
+2026-12-11 07:24:03,697 repeat (no new alert)  SW1  PORT_SECURITY-PSECURE_VIOLATION  score=0.99 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, cause
+2026-12-11 07:24:10,829 repeat (no new alert)  SW1  PORT_SECURITY-PSECURE_VIOLATION  score=1.00 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, cause
+2026-12-11 07:25:14,434 ok                     SW1  LINK-UPDOWN                      score=0.23 | %LINK-3-UPDOWN: Interface FastEthernet0/1, changed state to down
+2026-12-11 07:25:14,435 ok                     SW1  LINEPROTO-UPDOWN                 score=0.00 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, chang
+2026-12-11 07:25:20,616 ok                     SW1  LINK-CHANGED                     score=0.00 | %LINK-5-CHANGED: Interface FastEthernet0/1, changed state to up
+2026-12-11 07:25:20,617 ok                     SW1  LINEPROTO-UPDOWN                 score=0.00 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, chang
+2026-12-11 07:26:45,373 ok                     SW2  SYS-CONFIG_I                     score=0.00 | %SYS-5-CONFIG_I: Configured from console by console
+2026-12-11 07:27:20,841 ok                     SW2  LINK-UPDOWN                      score=0.24 | %LINK-3-UPDOWN: Interface FastEthernet0/3, changed state to down
+2026-12-11 07:27:20,842 ok                     SW2  LINEPROTO-UPDOWN                 score=0.00 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/3, chang
+2026-12-11 07:27:25,964 ok                     SW2  LINK-CHANGED                     score=0.00 | %LINK-5-CHANGED: Interface FastEthernet0/3, changed state to up
+2026-12-11 07:27:25,964 ok                     SW2  LINEPROTO-UPDOWN                 score=0.00 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/3, chang
+2026-12-11 07:27:28,068 ALERT HIGH             SW2  SPANTREE-BLOCK_BPDUGUARD         score=0.93 | %SPANTREE-2-BLOCK_BPDUGUARD: Received BPDU on port FastEthernet0/3 wit
+2026-12-11 07:27:28,069 ALERT HIGH             SW2  PM-ERR_DISABLE                   score=0.89 | %PM-4-ERR_DISABLE: bpduguard error detected on 0/3, putting 0/3 in err
+2026-12-11 07:27:30,183 ok                     SW2  LINK-CHANGED                     score=0.28 | %LINK-5-CHANGED: Interface FastEthernet0/3, changed state to administr
+2026-12-11 07:27:30,184 ok                     SW2  LINEPROTO-UPDOWN                 score=0.25 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/3, chang
+2026-12-11 07:31:14,037 ok                     SW2  LINK-CHANGED                     score=0.00 | %LINK-5-CHANGED: Interface FastEthernet0/3, changed state to up
+2026-12-11 07:31:14,037 ok                     SW2  LINEPROTO-UPDOWN                 score=0.00 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/3, chang
+2026-12-11 07:31:20,193 ok                     SW2  SYS-CONFIG_I                     score=0.01 | %SYS-5-CONFIG_I: Configured from console by console
+2026-12-11 07:36:28,258 Ctrl+C received
+2026-12-11 07:36:28,258 IDS stopped | processed=37 alerts=3 repeats_suppressed=3

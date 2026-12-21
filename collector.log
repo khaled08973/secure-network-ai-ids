@@ -1,0 +1,513 @@
+2026-12-09 01:31:13,539 [INFO] collector started | base=C:\pt_syslog | known records=0
+2026-12-09 01:31:13,546 [INFO] NEW 638cbff9cdeb4d06b07b | R1 | %SYS-5-CONFIG_I: Configured from console by console
+2026-12-09 01:31:13,550 [INFO] NEW 214a1b7bba7f7136154a | R1 | 17:31:11: %OSPF-5-ADJCHG: Process 10, Nbr 209.165.201.1 on Serial0/1/0 from LOADING to FUL
+2026-12-09 01:31:13,558 [INFO] NEW 8702ad1347e3addf9991 | R1 | %LINEPROTO-5-UPDOWN: Line protocol on Interface Serial0/1/0, changed state to up
+2026-12-09 01:34:00,219 [INFO] NEW 68a7f10c6a0e5d3dbb1e | SW1 | %LINK-5-CHANGED: Interface FastEthernet0/1, changed state to administratively down
+2026-12-09 01:34:00,226 [INFO] NEW 5992656cd13ddb0bd1b7 | SW1 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, changed state to down
+2026-12-09 01:34:08,274 [INFO] NEW 51e582d791c90909182f | SW1 | %LINK-5-CHANGED: Interface FastEthernet0/1, changed state to up
+2026-12-09 01:34:08,277 [INFO] NEW f11462afdd0cd41e5ddd | SW1 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, changed state to up
+2026-12-09 01:37:28,230 [INFO] Ctrl+C received
+2026-12-09 01:37:28,231 [INFO] collector stopped | new=7 duplicates=0 failed=0
+2026-12-09 01:39:18,431 [INFO] collector started | base=C:\pt_syslog | known records=7
+2026-12-09 01:39:18,436 [INFO] NEW 36dc8395b93d6ebeac95 | SW1 | %LINK-5-CHANGED: Interface FastEthernet0/1, changed state to administratively down
+2026-12-09 01:39:18,441 [INFO] NEW 2535ff4b096c08d9d41c | SW1 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, changed state to down
+2026-12-09 01:39:18,445 [INFO] NEW 6bedc43f8c5a2cf49dc0 | SW1 | %LINK-5-CHANGED: Interface FastEthernet0/1, changed state to up
+2026-12-09 01:39:18,447 [INFO] NEW 96cdc1f758a02cb1ef83 | SW1 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, changed state to up
+2026-12-09 01:56:33,721 [INFO] NEW e4b1588c740cde7aba9f | SW2 | %LINK-5-CHANGED: Interface FastEthernet0/1, changed state to administratively down
+2026-12-09 01:56:33,727 [INFO] NEW 842bca92f4b9ed5ea74c | SW2 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, changed state to down
+2026-12-09 01:56:41,774 [INFO] NEW bc51c70101850bfb7821 | SW2 | %LINK-5-CHANGED: Interface FastEthernet0/1, changed state to up
+2026-12-09 01:56:41,780 [INFO] NEW 542e2ae3725a5d4bd2a7 | SW2 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, changed state to up
+2026-12-09 01:58:57,231 [INFO] NEW 3f958e3716e96d6cdcce | SW1 | %LINK-3-UPDOWN: Interface FastEthernet0/1, changed state to down
+2026-12-09 01:58:57,240 [INFO] NEW ea224be6feb1ae9b9cfc | SW1 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, changed state to down
+2026-12-09 01:59:05,288 [INFO] NEW c05050677903a7289f90 | SW1 | %LINK-5-CHANGED: Interface FastEthernet0/1, changed state to up
+2026-12-09 01:59:05,292 [INFO] NEW 7c2da49f3cd605bb63ee | SW1 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, changed state to up
+2026-12-09 01:59:57,502 [INFO] NEW 5baae35ade887a1349a4 | SW1 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 000
+2026-12-09 02:00:03,554 [INFO] NEW a35f40b94a63381308fd | SW1 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 000
+2026-12-09 02:00:10,601 [INFO] NEW eb5b47bcf772cf597fb9 | SW1 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 000
+2026-12-09 02:00:16,643 [INFO] NEW b257268de39f150f2e29 | SW1 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 000
+2026-12-09 02:00:34,682 [INFO] NEW 07e5fd80f5624c0c0525 | SW1 | %LINK-3-UPDOWN: Interface FastEthernet0/1, changed state to down
+2026-12-09 02:00:34,686 [INFO] NEW ee04046c0d8171dc4366 | SW1 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, changed state to down
+2026-12-09 02:00:38,703 [INFO] NEW a5bfeaad7ab6982288c4 | SW1 | %LINK-5-CHANGED: Interface FastEthernet0/1, changed state to up
+2026-12-09 02:00:38,707 [INFO] NEW 8e609aeb691cbd3fff9e | SW1 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, changed state to up
+2026-12-09 02:02:10,147 [INFO] NEW 8a64867e731c85ce234b | SW2 | %LINK-3-UPDOWN: Interface FastEthernet0/3, changed state to down
+2026-12-09 02:02:10,152 [INFO] NEW ac9e58bf63a6f4ee226f | SW2 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/3, changed state to down
+2026-12-09 02:02:26,189 [INFO] NEW 202448ffcc88cf3af6c6 | SW2 | %LINK-5-CHANGED: Interface FastEthernet0/3, changed state to up
+2026-12-09 02:02:26,195 [INFO] NEW 2269e20c5e63bae1c795 | SW2 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/3, changed state to up
+2026-12-09 02:02:26,199 [INFO] NEW 81fb97f1ea07731df484 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:02:33,330 [INFO] NEW 1329c7eaa2e958fa42e2 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:02:35,371 [INFO] NEW 353278340edc00d7bab0 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:02:38,410 [INFO] NEW d562671aee182552067f | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:02:41,424 [INFO] NEW c4695ca842bbec6ddc15 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:02:44,467 [INFO] NEW 8d626d95e69434063a67 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:02:44,474 [INFO] NEW af60db81120b6ec6f8c7 | SW2 | %LINK-3-UPDOWN: Interface FastEthernet0/3, changed state to down
+2026-12-09 02:02:44,482 [INFO] NEW 4dc1b3ac29070b1371fe | SW2 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/3, changed state to down
+2026-12-09 02:03:43,611 [INFO] NEW bb020242b5cb12fa4636 | SW2 | %LINK-5-CHANGED: Interface FastEthernet0/3, changed state to up
+2026-12-09 02:03:43,618 [INFO] NEW 1c9c2d7497e3eccea729 | SW2 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/3, changed state to up
+2026-12-09 02:03:43,625 [INFO] NEW 1c2843ac81612fe747d2 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:03:43,631 [INFO] NEW 690445c421d5c5081010 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:03:46,669 [INFO] NEW d6a2435918d7f4400a3d | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:03:49,682 [INFO] NEW 93031383fefe1cf8c88d | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:03:51,721 [INFO] NEW a1f106de92a14abf7d1f | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:03:54,762 [INFO] NEW 52c9eb62477708207d4a | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:03:56,801 [INFO] NEW 7b3776df09729f6f5950 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:03:59,845 [INFO] NEW 156cc1aaf25090ef007f | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:04:03,858 [INFO] NEW a7de5ccc3a0475c28c80 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:04:06,900 [INFO] NEW 2d29ea92ebd83643eaa0 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:04:10,948 [INFO] NEW 8f66ccea1e9e22761b20 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:04:12,987 [INFO] NEW 8ca212a380ff94e5c87b | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:04:16,031 [INFO] NEW 856a784423971834a5b0 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:04:18,043 [INFO] NEW a5acba8dc8dfd72d4af5 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:04:21,085 [INFO] NEW f9efa0c26a029b4fd9c3 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:04:23,120 [INFO] NEW 72ecfba98f09bc6c2d37 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:04:24,157 [INFO] NEW 8ac38db9d5bce2a5330a | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:04:26,197 [INFO] NEW 99ac534dbf117b90a9b7 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:04:29,237 [INFO] NEW 4d59ef02155078dc815b | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:04:32,277 [INFO] NEW 66b6075bb89042fcb73f | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:04:35,319 [INFO] NEW 138399d075451f1f6c24 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:04:37,330 [INFO] NEW 253c61b8d7e6a0604ec5 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:04:40,373 [INFO] NEW fa3a00f8595e545a336d | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:04:43,412 [INFO] NEW 5854aa7939935e498a60 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:04:47,455 [INFO] NEW a489a02a962547d86a0c | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:04:49,495 [INFO] NEW 89065e301d1a030b626f | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:04:52,511 [INFO] NEW b6b58c7f9e47c9e32bca | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:04:54,548 [INFO] NEW 40c7e36b95f2d1ec6dfa | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:04:57,559 [INFO] NEW ee25d3ca0daae700c70b | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:04:59,595 [INFO] NEW d13ec6665ce3e1e584e7 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:05:01,636 [INFO] NEW 585bfeba04fab4806bbc | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:05:02,672 [INFO] NEW 64e3515ea19a1c099c72 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:05:02,679 [INFO] NEW b37d2ed8b769a471093b | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:05:05,724 [INFO] NEW 378e11d76a3f465cadca | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:05:07,764 [INFO] NEW 396961e7771de64a7eae | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:05:10,805 [INFO] NEW 16ad43008a9005c02fce | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:05:12,844 [INFO] NEW ba48954b25396f2bdaeb | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:05:15,886 [INFO] NEW 218ef551f7eacf4e09c9 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:05:17,925 [INFO] NEW c11e7d613ed8a03a2959 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:05:19,964 [INFO] NEW 98905068d3e0b727fc4b | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:05:23,003 [INFO] NEW eafa9ae2ca7315d0f49d | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:05:25,015 [INFO] NEW e334790535a8f5d51487 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:05:28,058 [INFO] NEW b529f61e1cd6ab8e6673 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:05:30,094 [INFO] NEW 80a27998a5e57e953c8f | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:05:33,136 [INFO] NEW 29f2def9e460c480e3a8 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:05:35,178 [INFO] NEW 15e4e55a774effa8b33b | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:05:37,217 [INFO] NEW f1ba0d74f0de41f9ec43 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:05:40,257 [INFO] NEW 2fa4fd7fb07e7392cc01 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:05:40,264 [INFO] NEW a3641aaf188a81abf99c | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:05:42,301 [INFO] NEW cfc81001927bfb6d81a2 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:05:45,341 [INFO] NEW 915b0e5fe1b51cb9cda3 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:05:47,379 [INFO] NEW aec01dbf90f4ffa717c1 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:05:50,419 [INFO] NEW aa812931a0f20bc9ea99 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:05:52,459 [INFO] NEW 9cc1a78f81fb9ca80f61 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:05:55,504 [INFO] NEW e1e7b1ce53d6a641dd44 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:05:57,545 [INFO] NEW 618e283b526e92b62b4a | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:06:00,586 [INFO] NEW 1b0b87f35a36e064c318 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:06:02,624 [INFO] NEW bb5b70e43f6faf6f7eb5 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:06:05,666 [INFO] NEW f4a9bb1bc7cf3e773746 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:06:07,704 [INFO] NEW 9b3aef7f0694400db358 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:06:09,730 [INFO] NEW 3dc3c8f5e42ea1c962e8 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:06:12,748 [INFO] NEW 7502398f47e96947a53a | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:06:14,788 [INFO] NEW 8aedd41c6145e3d84fdf | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:06:17,830 [INFO] NEW cc4d9b75ac5f67e289e0 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:06:17,840 [INFO] NEW fbeab303bb805f4e92fb | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:06:17,848 [INFO] NEW ce587c5f518cead754dc | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:06:19,889 [INFO] NEW f3347ac4b5cb9bc44fed | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:06:21,932 [INFO] NEW 5a039ccd29379d05c64e | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:06:23,942 [INFO] NEW 5d3449c7451df3b1612d | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:06:26,982 [INFO] NEW 944e7291c57eb552f274 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:06:29,022 [INFO] NEW ce4ba3ade9b718faf0cf | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:06:31,035 [INFO] NEW ded42ea4343ef2127956 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:06:34,077 [INFO] NEW c38afb64b412c540579f | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:06:38,120 [INFO] NEW 7dd5b30f19cf98706b22 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:06:40,139 [INFO] NEW be145ed987ae3e564ef7 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:06:43,156 [INFO] NEW 717b5bda3fa56b6948b1 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:06:46,173 [INFO] NEW ebce8d1e3ee9adaeb6d4 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:06:49,195 [INFO] NEW c73d0f188627333bdc2c | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:06:52,211 [INFO] NEW fa3a358ce239b8bca628 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:06:54,253 [INFO] NEW 2a3bf089206ac35bcc6b | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:06:56,295 [INFO] NEW 4f03d7acd3522e9bee3c | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:06:57,334 [INFO] NEW ed1a42ec8987fd4a5aa0 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:07:00,378 [INFO] NEW 6fa5963aaa8b3d92c04b | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:07:02,417 [INFO] NEW 43e396837ec895a9bae9 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:07:05,458 [INFO] NEW fc06c6f4f3198937fe6c | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:07:08,502 [INFO] NEW f68e11b00b9bd7132367 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:07:11,520 [INFO] NEW a82c2fc0365324379e61 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:07:13,559 [INFO] NEW 7c82d99151ef8c110186 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:07:16,600 [INFO] NEW f4d22e5228cbd75e4dc1 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:07:19,618 [INFO] NEW f6f728b53a67c51437a7 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:07:22,661 [INFO] NEW 535a7d0227c82750b0ef | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:07:25,699 [INFO] NEW d79c2ff0fdc332d71fe7 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:07:28,716 [INFO] NEW c1f3221cd5c8d856b074 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:07:32,760 [INFO] NEW 30b016463f924c912ae9 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:07:34,804 [INFO] NEW 034b326fd7c0675f30da | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:07:37,844 [INFO] NEW fa77393d10b164430a79 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:07:38,893 [INFO] NEW 93b723558ee5548698de | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:07:39,918 [INFO] NEW 9622367165523bb6f2da | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:07:39,926 [INFO] NEW 12bd129fdf639f824005 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:07:42,958 [INFO] NEW de2bfad05fefa81b3311 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:07:45,973 [INFO] NEW 659a940c212ce46e0624 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:07:49,015 [INFO] NEW 34bf52b8a810d0ab42f9 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:07:52,052 [INFO] NEW dcb3d309a06d53e08bd1 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:07:55,093 [INFO] NEW 4defe600af1618afa89c | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:07:58,134 [INFO] NEW 5e80ffdb30ad9b68c548 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:08:01,153 [INFO] NEW d5ac861c232543fa53ca | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:08:04,190 [INFO] NEW fcd1db73507c6b40ffb0 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:08:07,204 [INFO] NEW 1a1ff357191bd250ea9e | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:08:10,247 [INFO] NEW 7e347f7609a6d3e910c9 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:08:12,261 [INFO] NEW ab0dc5ff3405aa514788 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:08:14,299 [INFO] NEW cc5e26d5e50a97fe4763 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:08:17,338 [INFO] NEW 5a28ba5af277827d59b3 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:08:20,353 [INFO] NEW 45aecd2f81fd7f6727a9 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:08:24,398 [INFO] NEW 342228de3e4ff55d7bc4 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:08:27,408 [INFO] NEW 3f6d35724a91548c1a97 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:08:30,424 [INFO] NEW 250a68ad4126a6a7a7f6 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:08:33,467 [INFO] NEW f53f7d520c7483e269e2 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:08:35,480 [INFO] NEW 20bcb802e12582e6b025 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:08:38,523 [INFO] NEW b096f0e49febbd8cf51c | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:08:41,564 [INFO] NEW e2048ca27befab6ca9e0 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:08:43,606 [INFO] NEW 168ec9ab9def8ab22016 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:08:48,651 [INFO] NEW f61b3b4e9df46d94a9d3 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:08:51,692 [INFO] NEW fa35bf3d1e5f41cb60a7 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:08:54,731 [INFO] NEW 7c293f9371a780cf476b | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:08:57,746 [INFO] NEW ad31318d707a239284a1 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:08:59,789 [INFO] NEW 9507fd5a16527a869c94 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:09:03,836 [INFO] NEW 306f7a0e934104d7369a | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:09:04,871 [INFO] NEW fe624debfcbfd9bb3377 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:09:04,876 [INFO] NEW 6cdba899fe00adc6dcdf | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:09:05,886 [INFO] NEW 026a2b143e18d8da6c26 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:09:09,904 [INFO] NEW dc3c0f22b284550fa9dd | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:09:11,913 [INFO] NEW 9c0af6a2f44ed6255195 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:09:14,958 [INFO] NEW dc9ace4aadd68ea86c28 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:09:15,994 [INFO] NEW c7f82a80cf49bfa5e047 | SW2 | %LINK-3-UPDOWN: Interface FastEthernet0/3, changed state to down
+2026-12-09 02:09:17,033 [INFO] NEW 0c7a08fc6962cd325886 | SW2 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/3, changed state to down
+2026-12-09 02:09:30,094 [INFO] NEW b6cd89f3b9b396f6367b | SW2 | %LINK-5-CHANGED: Interface FastEthernet0/3, changed state to up
+2026-12-09 02:09:30,105 [INFO] NEW 648d58d638fbe95a6e23 | SW2 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/3, changed state to up
+2026-12-09 02:09:30,148 [INFO] NEW 7cbc4371e7a48ecf52a3 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:09:30,181 [INFO] NEW e3b77e9443ab5671d7fe | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:09:33,248 [INFO] NEW ed3cbaf133695ef9bbd4 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:09:36,260 [INFO] NEW caa446e653f83e0e520b | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:09:39,300 [INFO] NEW 9a5c84d4343355cad0ae | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:09:42,340 [INFO] NEW 0e9957f1b010e5417b84 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:09:45,353 [INFO] NEW 55baf6a61adc6cc5a2ad | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:09:50,397 [INFO] NEW 318f8eb37c9157da96dc | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:09:53,435 [INFO] NEW 2bd3ebd4b2efb290863e | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:09:58,449 [INFO] NEW 467f0099b348c7f1c09d | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:10:01,490 [INFO] NEW 991f12c2f22754a5b20f | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:10:04,503 [INFO] NEW 4f85ec8651da7cb3d9e0 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:10:07,515 [INFO] NEW 2246426d0ac49400db55 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:10:10,556 [INFO] NEW 489d4ab2acfd100b89bd | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:10:13,597 [INFO] NEW 4eb2d17a5663e128a3bb | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:10:15,634 [INFO] NEW 92cb567ceb9bc4cdaebc | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:10:17,675 [INFO] NEW ce24dbcd9f5d8a3c7d14 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:10:19,691 [INFO] NEW d05839d499d647db3ce4 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:10:22,733 [INFO] NEW 1a3b3ea873288a9212df | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:10:25,773 [INFO] NEW 21243b0e2fc213c026d1 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:10:27,812 [INFO] NEW 596c14ce356c85f3d773 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:10:30,858 [INFO] NEW bfcd41d399583831ad29 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:10:34,899 [INFO] NEW dbf3b889e4cf8c551eda | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:10:37,941 [INFO] NEW 8091f0621109eaeea079 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:10:40,982 [INFO] NEW 11b28d049a4f64f9e779 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:10:43,022 [INFO] NEW 4ad83f53f9ef6ffaf08c | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:10:46,064 [INFO] NEW 53a7efa547aac7e3fdf8 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:10:49,103 [INFO] NEW 0ec1d2768adb6ad3af40 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:10:52,122 [INFO] NEW b626eaf2e11c81ae6a6d | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:10:55,163 [INFO] NEW 2fb0493f2864f7118cfd | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:10:57,176 [INFO] NEW 8122325bd493c46c7fdd | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:10:57,185 [INFO] NEW bfc67190420de20bbc4c | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:10:57,224 [INFO] NEW 097f2a4721cae837d3e4 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:11:00,275 [INFO] NEW b47a3033f849bc4b8322 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:11:02,307 [INFO] NEW e26bab565aa0a8c32fc2 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:11:05,350 [INFO] NEW f195fd3511a8f3aaca78 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:11:09,393 [INFO] NEW ce09c610ddea9e421a0b | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:11:11,460 [INFO] NEW a45addd145db6721c1e0 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:11:14,502 [INFO] NEW 568446ae7e3e569dd12a | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:11:17,548 [INFO] NEW dcde49d64b62bac3d7a0 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:11:20,587 [INFO] NEW 62f083d495d8a0280636 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:11:22,625 [INFO] NEW e40b861c4627584acb0f | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:11:25,641 [INFO] NEW f2ff3499b243fe760e84 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:11:28,681 [INFO] NEW ffbd07adf30c93e82af4 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:11:31,696 [INFO] NEW 059bba020bea9328c99c | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:11:33,706 [INFO] NEW 6ef879aed77f74d8afe3 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:11:36,724 [INFO] NEW 6cc13846fca54140435e | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:11:38,765 [INFO] NEW b219f0f4682a87273f72 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:11:39,803 [INFO] NEW e0a4018c924a2d08a970 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:11:41,814 [INFO] NEW f56c91c0caeccb113727 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:11:45,857 [INFO] NEW 129fe4cbd32c91ac8157 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:11:47,900 [INFO] NEW fe719348b1f259dc8361 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:11:50,944 [INFO] NEW 55e42238628fd665a367 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:11:53,986 [INFO] NEW 79fd656ee97f2624c16d | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:11:56,027 [INFO] NEW ea2f25c9fe7af4c4932a | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:11:59,059 [INFO] NEW 921b77d851358bc854df | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:12:02,101 [INFO] NEW 63db4d3fa2bfd88ce7b9 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:12:05,146 [INFO] NEW c3efa77ef34c324d2f52 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:12:08,188 [INFO] NEW 4e7264559fd274442f5e | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:12:10,228 [INFO] NEW d66c93f922bb0ee35f34 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:12:13,272 [INFO] NEW 196914e9d98aec43b80f | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:12:16,313 [INFO] NEW de8e5786eec55c9d6a3c | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:12:18,350 [INFO] NEW c4c1e7728a91a0d51125 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:12:20,389 [INFO] NEW 9bca216713edaddf243e | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:12:20,396 [INFO] NEW a7fad85b5e50afdc1bc3 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:12:21,410 [INFO] NEW b487efa956bdf237a789 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:12:25,456 [INFO] NEW 20f8b74f234e1f8b6318 | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:12:27,493 [INFO] NEW 3b1f53827c6995e863b2 | SW2 | %LINK-3-UPDOWN: Interface FastEthernet0/3, changed state to down
+2026-12-09 02:12:27,501 [INFO] NEW acdb8aa177c30b012217 | SW2 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/3, changed state to down
+2026-12-09 02:12:38,549 [INFO] NEW d95b97efbc4881a61a7b | SW2 | %LINK-5-CHANGED: Interface FastEthernet0/3, changed state to up
+2026-12-09 02:12:38,562 [INFO] NEW 07e2bec583d20f2a3dbd | SW2 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/3, changed state to up
+2026-12-09 02:12:38,611 [INFO] NEW 947e2808e1b51e43efaf | SW2 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 009
+2026-12-09 02:13:26,738 [INFO] NEW 62851f3dd0dfdb697655 | SW2 | %LINK-5-CHANGED: Interface FastEthernet0/3, changed state to administratively down
+2026-12-09 02:13:26,745 [INFO] NEW e1a00a11a592b4d60cb4 | SW2 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/3, changed state to down
+2026-12-09 02:13:32,762 [INFO] NEW 896276c6da286eda92fa | SW2 | %LINK-5-CHANGED: Interface FastEthernet0/3, changed state to up
+2026-12-09 02:13:32,771 [INFO] NEW 089e3c5d2bb834514648 | SW2 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/3, changed state to up
+2026-12-09 02:21:38,623 [INFO] Ctrl+C received
+2026-12-09 02:21:38,625 [INFO] collector stopped | new=247 duplicates=1 failed=0
+2026-12-11 03:44:31,640 [INFO] collector started | base=C:\pt_syslog | known records=254
+2026-12-11 03:51:23,133 [INFO] NEW 698fc3359d85aceb2aa2 | SW1 | %SYS-5-CONFIG_I: Configured from console by console
+2026-12-11 03:51:50,214 [INFO] NEW 70c3b8ce0c74adaf9560 | SW1 | %LINK-5-CHANGED: Interface FastEthernet0/1, changed state to administratively down
+2026-12-11 03:51:50,218 [INFO] NEW d952e04f47bdbe26f0ee | SW1 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, changed state to down
+2026-12-11 03:51:56,229 [INFO] NEW a1bf4728753d30d617ac | SW1 | %LINK-5-CHANGED: Interface FastEthernet0/1, changed state to up
+2026-12-11 03:51:56,231 [INFO] NEW 5f734d9551740545fc21 | SW1 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, changed state to up
+2026-12-11 03:52:04,243 [INFO] NEW b38e4af923a9cc99bc75 | SW1 | %SYS-5-CONFIG_I: Configured from console by console
+2026-12-11 03:53:49,379 [INFO] NEW 3961b5a6b264b34bfe94 | SW1 | %SYS-5-CONFIG_I: Configured from console by console
+2026-12-11 03:56:49,599 [INFO] NEW 80106dfae313625be33f | SW2 | %SYS-5-CONFIG_I: Configured from console by console
+2026-12-11 04:00:07,913 [INFO] NEW 4444c83c7d7a0990ddd7 | SW1 | %SYS-5-CONFIG_I: Configured from console by console
+2026-12-11 04:00:23,937 [INFO] NEW b5934a720b8c53da6ddf | SW1 | %SYS-5-CONFIG_I: Configured from console by console
+2026-12-11 04:00:49,970 [INFO] NEW 107f1c1ccc9ea558bc13 | SW1 | %LINK-5-CHANGED: Interface FastEthernet0/1, changed state to administratively down
+2026-12-11 04:00:49,975 [INFO] NEW a143964fa36cffa73dbb | SW1 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, changed state to down
+2026-12-11 04:01:02,016 [INFO] NEW fd3f4a8b5b27cda4ab75 | SW1 | %LINK-5-CHANGED: Interface FastEthernet0/1, changed state to up
+2026-12-11 04:01:02,020 [INFO] NEW efd9875ed634f0bbcab7 | SW1 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, changed state to up
+2026-12-11 04:01:22,107 [INFO] NEW 82d245cfea98b79f71b1 | SW1 | %LINK-5-CHANGED: Interface FastEthernet0/3, changed state to administratively down
+2026-12-11 04:01:22,111 [INFO] NEW 52dcc06cef3d6b1aed5b | SW1 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/3, changed state to down
+2026-12-11 04:01:28,138 [INFO] NEW 492ad2e3e69f95672ef2 | SW1 | %LINK-5-CHANGED: Interface FastEthernet0/3, changed state to up
+2026-12-11 04:01:28,142 [INFO] NEW 8c9cd907626bbbd8aa04 | SW1 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/3, changed state to up
+2026-12-11 04:01:36,156 [INFO] NEW bdc98759584ae94766e2 | SW1 | %SYS-5-CONFIG_I: Configured from console by console
+2026-12-11 04:02:31,232 [INFO] NEW ef77801cd34378e035a8 | SW2 | %LINK-5-CHANGED: Interface FastEthernet0/1, changed state to administratively down
+2026-12-11 04:02:31,239 [INFO] NEW 9b799dad4c51005338c9 | SW2 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, changed state to down
+2026-12-11 04:02:37,267 [INFO] NEW c706f3eadcd01ea2ff00 | SW2 | %LINK-5-CHANGED: Interface FastEthernet0/1, changed state to up
+2026-12-11 04:02:37,272 [INFO] NEW fee7ce52b7adbfa650e2 | SW2 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, changed state to up
+2026-12-11 04:02:43,285 [INFO] NEW 7ead7493fac5dfcac1b4 | SW2 | %SYS-5-CONFIG_I: Configured from console by console
+2026-12-11 04:03:26,359 [INFO] NEW 1f021720e7d8728fe4b5 | SW2 | %LINK-5-CHANGED: Interface FastEthernet0/1, changed state to administratively down
+2026-12-11 04:03:26,365 [INFO] NEW 40412345571e90cca3ee | SW2 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, changed state to down
+2026-12-11 04:03:30,373 [INFO] NEW 503de3c78803fc5b3246 | SW2 | %LINK-5-CHANGED: Interface FastEthernet0/1, changed state to up
+2026-12-11 04:03:30,376 [INFO] NEW d8f8988afa3177714d4a | SW2 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, changed state to up
+2026-12-11 04:03:35,393 [INFO] NEW a70d877889fe97e3eb6d | SW2 | %SYS-5-CONFIG_I: Configured from console by console
+2026-12-11 04:03:53,442 [INFO] NEW 5c9a893c8318d7ce2dc2 | SW2 | %LINK-5-CHANGED: Interface FastEthernet0/1, changed state to administratively down
+2026-12-11 04:03:53,447 [INFO] NEW b733e00f7b4792b45ae8 | SW2 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, changed state to down
+2026-12-11 04:03:57,459 [INFO] NEW 52f960041662103ad6eb | SW2 | %LINK-5-CHANGED: Interface FastEthernet0/1, changed state to up
+2026-12-11 04:03:57,463 [INFO] NEW dcb79044e9dbfd7f75a6 | SW2 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, changed state to up
+2026-12-11 04:04:01,499 [INFO] NEW 91dafab4760b781e532e | SW2 | %SYS-5-CONFIG_I: Configured from console by console
+2026-12-11 04:11:28,151 [INFO] NEW 3d199ca815369db99be9 | SW1 | %LINK-3-UPDOWN: Interface FastEthernet0/1, changed state to down
+2026-12-11 04:11:28,154 [INFO] NEW 6a93e20a9f5ef2cd4d8b | SW1 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, changed state to down
+2026-12-11 04:11:42,176 [INFO] NEW 54aaa01058e3c9a3a3b3 | SW1 | %LINK-5-CHANGED: Interface FastEthernet0/1, changed state to up
+2026-12-11 04:11:42,178 [INFO] NEW 078400b5ead7a8e80761 | SW1 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, changed state to up
+2026-12-11 04:12:38,247 [INFO] NEW f6ebe50ac166412fba73 | SW1 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 000
+2026-12-11 04:12:44,286 [INFO] NEW 81d5af62b9787c20f5d6 | SW1 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 000
+2026-12-11 04:12:51,297 [INFO] NEW 697ef6205439fc8a1fe5 | SW1 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 000
+2026-12-11 04:12:57,308 [INFO] NEW 040164b7413a16a2e742 | SW1 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 000
+2026-12-11 04:14:18,441 [INFO] NEW 94210a38d655ed8e7c52 | SW1 | %LINK-3-UPDOWN: Interface FastEthernet0/1, changed state to down
+2026-12-11 04:14:18,444 [INFO] NEW 655fdaab6b09b39a7aa2 | SW1 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, changed state to down
+2026-12-11 04:14:22,465 [INFO] NEW 4151782eb808e8c6f224 | SW1 | %LINK-5-CHANGED: Interface FastEthernet0/1, changed state to up
+2026-12-11 04:14:22,475 [INFO] NEW f8a92e37c291ad3cffa6 | SW1 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, changed state to up
+2026-12-11 04:18:21,854 [INFO] NEW fdb6ba8898899c91319d | SW2 | %SYS-5-CONFIG_I: Configured from console by console
+2026-12-11 04:19:17,992 [INFO] NEW b1f978f9338cc67349f2 | SW2 | %LINK-3-UPDOWN: Interface FastEthernet0/3, changed state to down
+2026-12-11 04:19:18,003 [INFO] NEW d03e1a2ec8e4911c2639 | SW2 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/3, changed state to down
+2026-12-11 04:19:32,049 [INFO] NEW 7817a63900176d7aaf2e | SW2 | %LINK-5-CHANGED: Interface FastEthernet0/3, changed state to up
+2026-12-11 04:19:32,065 [INFO] NEW 537cc2ce210cde766006 | SW2 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/3, changed state to up
+2026-12-11 04:19:34,079 [INFO] NEW 2105e069d1111c046970 | SW2 | %SPANTREE-2-BLOCK_BPDUGUARD: Received BPDU on port FastEthernet0/3 with BPDU Guard enabled
+2026-12-11 04:19:34,089 [INFO] NEW 1b69aa05705d10c7255b | SW2 | %PM-4-ERR_DISABLE: bpduguard error detected on 0/3, putting 0/3 in err-disable state
+2026-12-11 04:19:36,101 [INFO] NEW 085ff09da8e8ad185f14 | SW2 | %LINK-5-CHANGED: Interface FastEthernet0/3, changed state to administratively down
+2026-12-11 04:19:36,108 [INFO] NEW a6c0c674ea073849393c | SW2 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/3, changed state to down
+2026-12-11 04:25:27,815 [INFO] NEW 8b2122f5d0ac576b0711 | SW2 | %LINK-5-CHANGED: Interface FastEthernet0/3, changed state to up
+2026-12-11 04:25:27,819 [INFO] NEW 83da3d5e4ef517c382bf | SW2 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/3, changed state to up
+2026-12-11 04:25:32,876 [INFO] NEW c72296be036eb6d357e7 | SW2 | %SYS-5-CONFIG_I: Configured from console by console
+2026-12-11 04:32:00,245 [INFO] Ctrl+C received
+2026-12-11 04:32:00,247 [INFO] collector stopped | new=58 duplicates=0 failed=0
+2026-12-11 04:49:22,055 [INFO] collector started | base=C:\pt_syslog | known records=312
+2026-12-11 04:50:58,378 [INFO] NEW fb0b210d50190056afc7 | SW1 | %SYS-5-CONFIG_I: Configured from console by console
+2026-12-11 04:51:12,446 [INFO] NEW aaa0602bd64a280bded6 | SW1 | %SYS-5-CONFIG_I: Configured from console by console
+2026-12-11 04:51:38,543 [INFO] NEW 1ea6351711f2247eac43 | SW1 | %LINK-5-CHANGED: Interface FastEthernet0/3, changed state to administratively down
+2026-12-11 04:51:38,549 [INFO] NEW 6b6dfbf256ac76049cb9 | SW1 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/3, changed state to down
+2026-12-11 04:51:44,610 [INFO] NEW b9e8a1177161358361ed | SW1 | %LINK-5-CHANGED: Interface FastEthernet0/3, changed state to up
+2026-12-11 04:51:44,615 [INFO] NEW a2df369164cb3b6b3d2d | SW1 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/3, changed state to up
+2026-12-11 04:51:51,669 [INFO] NEW 4894eb1f378938a211ea | SW1 | %SYS-5-CONFIG_I: Configured from console by console
+2026-12-11 04:52:39,899 [INFO] NEW 004644f3387c72e1a55c | SW2 | %LINK-5-CHANGED: Interface FastEthernet0/1, changed state to administratively down
+2026-12-11 04:52:39,904 [INFO] NEW 1c372a6debdf586e06d3 | SW2 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, changed state to down
+2026-12-11 04:52:46,947 [INFO] NEW b31ff0a3a7ef3b9883a5 | SW2 | %LINK-5-CHANGED: Interface FastEthernet0/1, changed state to up
+2026-12-11 04:52:46,954 [INFO] NEW be31c5b75c9533266017 | SW2 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, changed state to up
+2026-12-11 04:52:52,997 [INFO] NEW 7230abc10f20c614a5d5 | SW2 | %SYS-5-CONFIG_I: Configured from console by console
+2026-12-11 04:53:29,168 [INFO] NEW db377f74fd4042988c3f | SW1 | %SYS-5-CONFIG_I: Configured from console by console
+2026-12-11 04:53:40,224 [INFO] NEW 116a052ac4cf891903e5 | SW1 | %SYS-5-CONFIG_I: Configured from console by console
+2026-12-11 04:54:07,431 [INFO] NEW 5e12e5f6d257129890ab | SW1 | %LINK-5-CHANGED: Interface FastEthernet0/3, changed state to administratively down
+2026-12-11 04:54:07,435 [INFO] NEW 81e51e8eff03bb9b4146 | SW1 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/3, changed state to down
+2026-12-11 04:54:15,516 [INFO] NEW 95c5211bba44edc1ba2e | SW1 | %LINK-5-CHANGED: Interface FastEthernet0/3, changed state to up
+2026-12-11 04:54:15,522 [INFO] NEW d2bb41b15c88edd5de3e | SW1 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/3, changed state to up
+2026-12-11 04:54:21,587 [INFO] NEW aab7419d653be91e5556 | SW1 | %SYS-5-CONFIG_I: Configured from console by console
+2026-12-11 04:54:50,691 [INFO] NEW 97d13f34360bc31c1bfb | SW2 | %LINK-5-CHANGED: Interface FastEthernet0/1, changed state to administratively down
+2026-12-11 04:54:50,696 [INFO] NEW abbdd5896532243e93e0 | SW2 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, changed state to down
+2026-12-11 04:54:57,752 [INFO] NEW 5cba13591a7e3d3a85f6 | SW2 | %LINK-5-CHANGED: Interface FastEthernet0/1, changed state to up
+2026-12-11 04:54:57,759 [INFO] NEW 7be2be92b1fb99585af1 | SW2 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, changed state to up
+2026-12-11 04:55:04,827 [INFO] NEW 04d4fcc18694f5bc5761 | SW2 | %SYS-5-CONFIG_I: Configured from console by console
+2026-12-11 04:56:47,067 [INFO] NEW 1afdaa09cf8099911be3 | SW1 | %LINK-3-UPDOWN: Interface FastEthernet0/1, changed state to down
+2026-12-11 04:56:47,071 [INFO] NEW 610614e0eabbe25c156f | SW1 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, changed state to down
+2026-12-11 04:56:52,111 [INFO] NEW 66afd10da3f4d3720872 | SW1 | %LINK-5-CHANGED: Interface FastEthernet0/1, changed state to up
+2026-12-11 04:56:52,124 [INFO] NEW a303f0ddefc3653165c6 | SW1 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, changed state to up
+2026-12-11 04:57:18,173 [INFO] NEW 805af1df6b4ccf55e71d | SW1 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 000
+2026-12-11 04:57:25,243 [INFO] NEW 91d6d9974dac549026ff | SW1 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 000
+2026-12-11 04:57:31,289 [INFO] NEW e6c83a6befb4f2ccd862 | SW1 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 000
+2026-12-11 04:57:38,351 [INFO] NEW 29762289ce4affe4facb | SW1 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 000
+2026-12-11 04:57:57,422 [INFO] NEW 35cca1975431e39c8a19 | SW1 | %LINK-3-UPDOWN: Interface FastEthernet0/1, changed state to down
+2026-12-11 04:57:57,430 [INFO] NEW 08a7bfd657c6140e2c76 | SW1 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, changed state to down
+2026-12-11 04:58:01,469 [INFO] NEW 87e3b2ebdd4cf6a0bc81 | SW1 | %LINK-5-CHANGED: Interface FastEthernet0/1, changed state to up
+2026-12-11 04:58:01,475 [INFO] NEW ccc431322ebf77f81f97 | SW1 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, changed state to up
+2026-12-11 04:59:49,857 [INFO] NEW 9557ec4f9ec9980672fa | SW2 | %SYS-5-CONFIG_I: Configured from console by console
+2026-12-11 05:00:29,993 [INFO] NEW c1e6a316685a764e257c | SW2 | %LINK-3-UPDOWN: Interface FastEthernet0/3, changed state to down
+2026-12-11 05:00:30,001 [INFO] NEW b5748357488353119cd1 | SW2 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/3, changed state to down
+2026-12-11 05:00:46,064 [INFO] NEW 068a30bca47911c3da4c | SW2 | %LINK-5-CHANGED: Interface FastEthernet0/3, changed state to up
+2026-12-11 05:00:46,069 [INFO] NEW 367a049b2dec5b3c7c16 | SW2 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/3, changed state to up
+2026-12-11 05:00:48,084 [INFO] NEW 1678ee515b8403f506c4 | SW2 | %SPANTREE-2-BLOCK_BPDUGUARD: Received BPDU on port FastEthernet0/3 with BPDU Guard enabled
+2026-12-11 05:00:49,129 [INFO] NEW 26f308bd7ca106061118 | SW2 | %PM-4-ERR_DISABLE: bpduguard error detected on 0/3, putting 0/3 in err-disable state
+2026-12-11 05:00:51,166 [INFO] NEW 2f033225104b6ce637ef | SW2 | %LINK-5-CHANGED: Interface FastEthernet0/3, changed state to administratively down
+2026-12-11 05:00:51,176 [INFO] NEW 0b94e15d3691814ebe93 | SW2 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/3, changed state to down
+2026-12-11 05:05:03,162 [INFO] NEW ea478e9eb68c8898d4f7 | SW2 | %LINK-5-CHANGED: Interface FastEthernet0/3, changed state to up
+2026-12-11 05:05:03,168 [INFO] NEW 9b1cd872437401c283ef | SW2 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/3, changed state to up
+2026-12-11 05:05:10,236 [INFO] NEW a2db7b937a513adc543a | SW2 | %SYS-5-CONFIG_I: Configured from console by console
+2026-12-11 05:09:32,626 [INFO] NEW 6ffc846eaea53111c545 | SW1 | %SYS-5-CONFIG_I: Configured from console by console
+2026-12-11 05:09:44,702 [INFO] NEW 8bc5009fcdc076b5c67b | SW1 | %SYS-5-CONFIG_I: Configured from console by console
+2026-12-11 05:10:03,793 [INFO] NEW fd4b83653c088126217c | SW1 | %LINK-5-CHANGED: Interface FastEthernet0/3, changed state to administratively down
+2026-12-11 05:10:03,798 [INFO] NEW 221d4a8b5c46bfa5078c | SW1 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/3, changed state to down
+2026-12-11 05:10:09,900 [INFO] NEW 2df7231fc1758b0a1676 | SW1 | %LINK-5-CHANGED: Interface FastEthernet0/3, changed state to up
+2026-12-11 05:10:09,903 [INFO] NEW b521bc9984cf85d294a8 | SW1 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/3, changed state to up
+2026-12-11 05:10:16,010 [INFO] NEW 4b13e53ba23d2a018eb5 | SW1 | %SYS-5-CONFIG_I: Configured from console by console
+2026-12-11 05:10:52,172 [INFO] NEW eec87adf923c6967ad64 | SW2 | %LINK-5-CHANGED: Interface FastEthernet0/1, changed state to administratively down
+2026-12-11 05:10:52,177 [INFO] NEW 84e1610b4bde4e1ca900 | SW2 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, changed state to down
+2026-12-11 05:10:58,234 [INFO] NEW 3f4bd2882d1778a8fab1 | SW2 | %LINK-5-CHANGED: Interface FastEthernet0/1, changed state to up
+2026-12-11 05:10:58,242 [INFO] NEW 1f2c159408943c044c92 | SW2 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, changed state to up
+2026-12-11 05:11:02,301 [INFO] NEW 944a2fde6a320baf4615 | SW2 | %SYS-5-CONFIG_I: Configured from console by console
+2026-12-11 05:11:20,381 [INFO] NEW 0ded337fbbfdab553c78 | SW1 | %SYS-5-CONFIG_I: Configured from console by console
+2026-12-11 05:11:28,439 [INFO] NEW 99c2735c49347cf1c364 | SW1 | %SYS-5-CONFIG_I: Configured from console by console
+2026-12-11 05:11:44,545 [INFO] NEW 5eed850410b67c28447c | SW1 | %LINK-5-CHANGED: Interface FastEthernet0/3, changed state to administratively down
+2026-12-11 05:11:44,552 [INFO] NEW 85f6f684f418825f8de8 | SW1 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/3, changed state to down
+2026-12-11 05:11:50,599 [INFO] NEW f806b9a70b11ee9c6240 | SW1 | %LINK-5-CHANGED: Interface FastEthernet0/3, changed state to up
+2026-12-11 05:11:50,607 [INFO] NEW de89136d9af93720e14b | SW1 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/3, changed state to up
+2026-12-11 05:11:56,666 [INFO] NEW d79ed3b26be0188c174d | SW1 | %SYS-5-CONFIG_I: Configured from console by console
+2026-12-11 05:12:18,744 [INFO] NEW 57c6097e384f150de8f6 | SW2 | %LINK-5-CHANGED: Interface FastEthernet0/1, changed state to administratively down
+2026-12-11 05:12:18,754 [INFO] NEW 50c3a1d3b86a95adf2af | SW2 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, changed state to down
+2026-12-11 05:12:24,801 [INFO] NEW d85d543a97039cc02d97 | SW2 | %LINK-5-CHANGED: Interface FastEthernet0/1, changed state to up
+2026-12-11 05:12:24,805 [INFO] NEW ddfe05fc271a34a2fd1f | SW2 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, changed state to up
+2026-12-11 05:12:29,844 [INFO] NEW 39d3bc1b0bb073f815a2 | SW2 | %SYS-5-CONFIG_I: Configured from console by console
+2026-12-11 05:13:39,106 [INFO] NEW cc3d7572cb1cae607bfa | SW1 | %LINK-3-UPDOWN: Interface FastEthernet0/1, changed state to down
+2026-12-11 05:13:39,113 [INFO] NEW 3fc86dad314a37d4fe22 | SW1 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, changed state to down
+2026-12-11 05:13:43,154 [INFO] NEW 7b01796041ce2296169d | SW1 | %LINK-5-CHANGED: Interface FastEthernet0/1, changed state to up
+2026-12-11 05:13:43,163 [INFO] NEW 4e153e804a90278e43a8 | SW1 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, changed state to up
+2026-12-11 05:13:56,225 [INFO] NEW 9737ffce2ea57f663cb5 | SW1 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 000
+2026-12-11 05:14:03,271 [INFO] NEW 4b8a60f58e484ced5862 | SW1 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 000
+2026-12-11 05:14:09,332 [INFO] NEW 78bc4c7a4fdabc6412f5 | SW1 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 000
+2026-12-11 05:14:16,403 [INFO] NEW a4c019c3f55b2c5ec352 | SW1 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 000
+2026-12-11 05:14:41,498 [INFO] NEW 2fd5db3d845d193a84f5 | SW1 | %LINK-3-UPDOWN: Interface FastEthernet0/1, changed state to down
+2026-12-11 05:14:41,504 [INFO] NEW 99e00b6bcfe975bdfcb6 | SW1 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, changed state to down
+2026-12-11 05:14:44,515 [INFO] NEW 609a7ab639d048af61fc | SW1 | %LINK-5-CHANGED: Interface FastEthernet0/1, changed state to up
+2026-12-11 05:14:44,525 [INFO] NEW 3447a7496250906da0e8 | SW1 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, changed state to up
+2026-12-11 05:16:15,750 [INFO] NEW 0336150e2977d2d05e61 | SW2 | %SYS-5-CONFIG_I: Configured from console by console
+2026-12-11 05:17:03,942 [INFO] NEW ba7c2391decd0766b06a | SW2 | %LINK-3-UPDOWN: Interface FastEthernet0/3, changed state to down
+2026-12-11 05:17:03,949 [INFO] NEW 132880bb51eb0cfc4b3e | SW2 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/3, changed state to down
+2026-12-11 05:17:10,001 [INFO] NEW 05455579909a9aabfbf2 | SW2 | %LINK-5-CHANGED: Interface FastEthernet0/3, changed state to up
+2026-12-11 05:17:10,007 [INFO] NEW 2e37236be93b0f8de8c4 | SW2 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/3, changed state to up
+2026-12-11 05:17:12,046 [INFO] NEW 18ab88b2b3cc1192188c | SW2 | %SPANTREE-2-BLOCK_BPDUGUARD: Received BPDU on port FastEthernet0/3 with BPDU Guard enabled
+2026-12-11 05:17:12,051 [INFO] NEW 61fbd792d5d0c5ae843f | SW2 | %PM-4-ERR_DISABLE: bpduguard error detected on 0/3, putting 0/3 in err-disable state
+2026-12-11 05:17:14,099 [INFO] NEW eff1ee12e5f89ba4c88e | SW2 | %LINK-5-CHANGED: Interface FastEthernet0/3, changed state to administratively down
+2026-12-11 05:17:15,135 [INFO] NEW 0fde3825462a06f6e12b | SW2 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/3, changed state to down
+2026-12-11 05:19:51,606 [INFO] NEW 8d7d906fbbf0b0c56f95 | SW2 | %LINK-5-CHANGED: Interface FastEthernet0/3, changed state to up
+2026-12-11 05:19:51,611 [INFO] NEW 3b86b137d7d950c10c72 | SW2 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/3, changed state to up
+2026-12-11 05:19:58,668 [INFO] NEW cfa4eca51c57ac04a94b | SW2 | %SYS-5-CONFIG_I: Configured from console by console
+2026-12-11 05:21:20,500 [INFO] Ctrl+C received
+2026-12-11 05:21:20,502 [INFO] collector stopped | new=96 duplicates=58 failed=0
+2026-12-11 05:48:35,782 [INFO] collector started | base=C:\pt_syslog | known records=408
+2026-12-11 05:57:18,137 [INFO] NEW c306a8f25d1ca9e767a1 | SW1 | %SYS-5-CONFIG_I: Configured from console by console
+2026-12-11 05:57:30,234 [INFO] NEW 1e5fa1d74fb80aae99c6 | SW1 | %SYS-5-CONFIG_I: Configured from console by console
+2026-12-11 05:58:18,484 [INFO] NEW be0b34ab5cc4676aa718 | SW1 | %LINK-5-CHANGED: Interface FastEthernet0/3, changed state to administratively down
+2026-12-11 05:58:18,491 [INFO] NEW 168e85d1b4a9a82b1be0 | SW1 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/3, changed state to down
+2026-12-11 05:58:23,532 [INFO] NEW 07b7d3ea78a006d989cb | SW1 | %LINK-5-CHANGED: Interface FastEthernet0/3, changed state to up
+2026-12-11 05:58:23,537 [INFO] NEW 381a0880cb0b867a4840 | SW1 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/3, changed state to up
+2026-12-11 05:58:27,599 [INFO] NEW 5a536cbb5c1be24d046d | SW1 | %SYS-5-CONFIG_I: Configured from console by console
+2026-12-11 05:58:57,756 [INFO] NEW 628f4e87dc8c210a6953 | SW2 | %LINK-5-CHANGED: Interface FastEthernet0/1, changed state to administratively down
+2026-12-11 05:58:57,761 [INFO] NEW 5341fe95bb0d3ef8490a | SW2 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, changed state to down
+2026-12-11 05:59:04,813 [INFO] NEW 6e3e4982bab4ec061997 | SW2 | %LINK-5-CHANGED: Interface FastEthernet0/1, changed state to up
+2026-12-11 05:59:04,818 [INFO] NEW d95e9fb6b3372330368f | SW2 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, changed state to up
+2026-12-11 05:59:17,907 [INFO] NEW a9e0a1025b54f37d7893 | SW2 | %SYS-5-CONFIG_I: Configured from console by console
+2026-12-11 06:01:30,324 [INFO] NEW 3d14ebfe5f96f71f6c65 | SW1 | %SYS-5-CONFIG_I: Configured from console by console
+2026-12-11 06:01:40,379 [INFO] NEW 74c1f29169b6ca3f0348 | SW1 | %SYS-5-CONFIG_I: Configured from console by console
+2026-12-11 06:01:53,521 [INFO] NEW db9d002f14e47498fc41 | SW1 | %LINK-5-CHANGED: Interface FastEthernet0/3, changed state to administratively down
+2026-12-11 06:01:53,526 [INFO] NEW a617628b9df3844bbe08 | SW1 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/3, changed state to down
+2026-12-11 06:01:59,585 [INFO] NEW ce28c3d1c8c67a57a199 | SW1 | %LINK-5-CHANGED: Interface FastEthernet0/3, changed state to up
+2026-12-11 06:01:59,593 [INFO] NEW b14d442e5971fb00eac2 | SW1 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/3, changed state to up
+2026-12-11 06:02:03,635 [INFO] NEW f1d5eb88a1c8b47bf310 | SW1 | %SYS-5-CONFIG_I: Configured from console by console
+2026-12-11 06:02:19,705 [INFO] NEW c989bd108927cbc7d250 | SW2 | %LINK-5-CHANGED: Interface FastEthernet0/1, changed state to administratively down
+2026-12-11 06:02:19,715 [INFO] NEW a1f196623f46830ab6ec | SW2 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, changed state to down
+2026-12-11 06:02:24,765 [INFO] NEW c29b83b9719fadf0be66 | SW2 | %LINK-5-CHANGED: Interface FastEthernet0/1, changed state to up
+2026-12-11 06:02:24,774 [INFO] NEW 3e2330be3feff7e50415 | SW2 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, changed state to up
+2026-12-11 06:02:29,807 [INFO] NEW 87596b01eed913894c95 | SW2 | %SYS-5-CONFIG_I: Configured from console by console
+2026-12-11 06:04:42,139 [INFO] NEW ff1d7837bd242d6464ad | SW1 | %LINK-3-UPDOWN: Interface FastEthernet0/1, changed state to down
+2026-12-11 06:04:42,150 [INFO] NEW 4011833d5809452b6713 | SW1 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, changed state to down
+2026-12-11 06:04:47,193 [INFO] NEW 1e0bd5b880648678b913 | SW1 | %LINK-5-CHANGED: Interface FastEthernet0/1, changed state to up
+2026-12-11 06:04:47,197 [INFO] NEW f4dabdff2e81bfe0410c | SW1 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, changed state to up
+2026-12-11 06:05:21,327 [INFO] NEW 6fd88cffeb2a94db4b89 | SW1 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 000
+2026-12-11 06:05:27,402 [INFO] NEW 6abad758f2812ecc06f3 | SW1 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 000
+2026-12-11 06:05:34,500 [INFO] NEW 796230dd8ed282f59948 | SW1 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 000
+2026-12-11 06:05:41,591 [INFO] NEW e766f4f5b7b8ee683b8e | SW1 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 000
+2026-12-11 06:10:30,241 [INFO] NEW 40045742a1ca7895b41e | SW2 | %SYS-5-CONFIG_I: Configured from console by console
+2026-12-11 06:10:57,277 [INFO] NEW 027057e0b7038c73e5b9 | SW2 | %LINK-3-UPDOWN: Interface FastEthernet0/3, changed state to down
+2026-12-11 06:10:57,281 [INFO] NEW 50916a16191815e8a8f6 | SW2 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/3, changed state to down
+2026-12-11 06:11:18,321 [INFO] NEW d2e3bfeeeb3974228b66 | SW1 | %LINK-3-UPDOWN: Interface FastEthernet0/1, changed state to down
+2026-12-11 06:11:18,326 [INFO] NEW c7703bbeaac68194d5bf | SW1 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, changed state to down
+2026-12-11 06:13:15,480 [INFO] NEW b8db0d4ec2fb71e1d8f6 | SW2 | %LINK-5-CHANGED: Interface FastEthernet0/3, changed state to up
+2026-12-11 06:13:15,485 [INFO] NEW 326a339979fcd6355dc2 | SW2 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/3, changed state to up
+2026-12-11 06:14:03,550 [INFO] NEW 60f687070158aaeb7c0a | SW2 | %LINK-3-UPDOWN: Interface FastEthernet0/3, changed state to down
+2026-12-11 06:14:03,553 [INFO] NEW fd77af21830f609deb82 | SW2 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/3, changed state to down
+2026-12-11 06:15:45,695 [INFO] NEW 757ca569adb7c660aeab | SW2 | %LINK-5-CHANGED: Interface FastEthernet0/3, changed state to up
+2026-12-11 06:15:45,697 [INFO] NEW 567953f71874c9166d3a | SW2 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/3, changed state to up
+2026-12-11 06:15:47,703 [INFO] NEW e02280f678a57fd6beda | SW2 | %SPANTREE-2-BLOCK_BPDUGUARD: Received BPDU on port FastEthernet0/3 with BPDU Guard enabled
+2026-12-11 06:15:47,708 [INFO] NEW 3f30c36e5014e9a5289b | SW2 | %PM-4-ERR_DISABLE: bpduguard error detected on 0/3, putting 0/3 in err-disable state
+2026-12-11 06:15:49,721 [INFO] NEW d12a20c19e652088db47 | SW2 | %LINK-5-CHANGED: Interface FastEthernet0/3, changed state to administratively down
+2026-12-11 06:15:49,724 [INFO] NEW 822b54fbce8f76a6ad84 | SW2 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/3, changed state to down
+2026-12-11 06:20:54,130 [INFO] NEW 2694daf83baa2f0da5a0 | SW2 | %LINK-5-CHANGED: Interface FastEthernet0/3, changed state to up
+2026-12-11 06:20:54,131 [INFO] NEW 70c60774cf32caa1b4ef | SW2 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/3, changed state to up
+2026-12-11 06:21:02,146 [INFO] NEW 842898ece5ee2420fef0 | SW2 | %SYS-5-CONFIG_I: Configured from console by console
+2026-12-11 06:23:17,699 [INFO] Ctrl+C received
+2026-12-11 06:23:17,700 [INFO] collector stopped | new=50 duplicates=0 failed=0
+2026-12-11 06:55:09,519 [INFO] collector started | base=C:\pt_syslog | known records=458
+2026-12-11 06:55:09,527 [INFO] NEW 6d18079a33e1ded1cb60 | SW1 | %LINK-5-CHANGED: Interface FastEthernet0/1, changed state to up
+2026-12-11 06:55:09,530 [INFO] NEW 50ff265e76fcdedab25e | SW1 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, changed state to up
+2026-12-11 07:09:02,476 [INFO] NEW 929d2cfcb21e65a28345 | SW1 | %SYS-5-CONFIG_I: Configured from console by console
+2026-12-11 07:16:06,965 [INFO] NEW a50df6d6ed44acb09092 | SW1 | %LINK-5-CHANGED: Interface FastEthernet0/3, changed state to administratively down
+2026-12-11 07:16:06,969 [INFO] NEW 95ca843619221308d7d2 | SW1 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/3, changed state to down
+2026-12-11 07:16:13,979 [INFO] NEW 70a2a252eca95a7707c1 | SW1 | %LINK-5-CHANGED: Interface FastEthernet0/3, changed state to up
+2026-12-11 07:16:13,980 [INFO] NEW cc77883bd651199f38ae | SW1 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/3, changed state to up
+2026-12-11 07:16:19,986 [INFO] NEW a0f898464f73edcee129 | SW1 | %SYS-5-CONFIG_I: Configured from console by console
+2026-12-11 07:17:09,039 [INFO] NEW e086b81896bb66c40658 | SW2 | %LINK-5-CHANGED: Interface FastEthernet0/1, changed state to administratively down
+2026-12-11 07:17:09,041 [INFO] NEW 96d663f8f78cf4aa64bf | SW2 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, changed state to down
+2026-12-11 07:17:16,059 [INFO] NEW fb048f3493110dc1ec4f | SW2 | %LINK-5-CHANGED: Interface FastEthernet0/1, changed state to up
+2026-12-11 07:17:16,062 [INFO] NEW 2188613cee23030d3a95 | SW2 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, changed state to up
+2026-12-11 07:17:22,077 [INFO] NEW 2e354e653c4341abf1d7 | SW2 | %SYS-5-CONFIG_I: Configured from console by console
+2026-12-11 07:23:22,475 [INFO] NEW 95d9c3d10d78db8fe6f4 | SW1 | %LINK-3-UPDOWN: Interface FastEthernet0/1, changed state to down
+2026-12-11 07:23:22,477 [INFO] NEW 15f71d2ea55465b02d00 | SW1 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, changed state to down
+2026-12-11 07:23:26,484 [INFO] NEW 317d169a603c090bb3fd | SW1 | %LINK-5-CHANGED: Interface FastEthernet0/1, changed state to up
+2026-12-11 07:23:26,486 [INFO] NEW 61bd3d55d3a79c142e76 | SW1 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, changed state to up
+2026-12-11 07:23:51,517 [INFO] NEW 5700b6f3642484908c56 | SW1 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 000
+2026-12-11 07:23:57,525 [INFO] NEW 4b02a1afe6cf8ae8524d | SW1 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 000
+2026-12-11 07:24:03,537 [INFO] NEW 17222ccec76fc037d806 | SW1 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 000
+2026-12-11 07:24:10,554 [INFO] NEW b605aee3bd131aa8acc1 | SW1 | %PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 000
+2026-12-11 07:25:13,634 [INFO] NEW 8379105a00655e138b32 | SW1 | %LINK-3-UPDOWN: Interface FastEthernet0/1, changed state to down
+2026-12-11 07:25:13,635 [INFO] NEW b9cfcb4ec74fc914c69f | SW1 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, changed state to down
+2026-12-11 07:25:19,652 [INFO] NEW c0c3c262e6477885459e | SW1 | %LINK-5-CHANGED: Interface FastEthernet0/1, changed state to up
+2026-12-11 07:25:19,655 [INFO] NEW 2e92b8077e21738743da | SW1 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, changed state to up
+2026-12-11 07:26:44,763 [INFO] NEW 68f5bd2e6f7f88dffb68 | SW2 | %SYS-5-CONFIG_I: Configured from console by console
+2026-12-11 07:27:19,808 [INFO] NEW f7cb7cbd9e9ef92fb4f3 | SW2 | %LINK-3-UPDOWN: Interface FastEthernet0/3, changed state to down
+2026-12-11 07:27:19,811 [INFO] NEW adc412ca866876a14e69 | SW2 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/3, changed state to down
+2026-12-11 07:27:25,823 [INFO] NEW 9c008dd02123c1c53281 | SW2 | %LINK-5-CHANGED: Interface FastEthernet0/3, changed state to up
+2026-12-11 07:27:25,825 [INFO] NEW b003ef34c09b549d4d8a | SW2 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/3, changed state to up
+2026-12-11 07:27:27,836 [INFO] NEW b088b54ed55acb2e02a6 | SW2 | %SPANTREE-2-BLOCK_BPDUGUARD: Received BPDU on port FastEthernet0/3 with BPDU Guard enabled
+2026-12-11 07:27:27,840 [INFO] NEW d428cf1f4ef4eaf44a91 | SW2 | %PM-4-ERR_DISABLE: bpduguard error detected on 0/3, putting 0/3 in err-disable state
+2026-12-11 07:27:29,849 [INFO] NEW c83046cd21d4ee3b9779 | SW2 | %LINK-5-CHANGED: Interface FastEthernet0/3, changed state to administratively down
+2026-12-11 07:27:29,851 [INFO] NEW ae97b40b54d2e4123060 | SW2 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/3, changed state to down
+2026-12-11 07:31:13,105 [INFO] NEW 0852d81aa16740992e92 | SW2 | %LINK-5-CHANGED: Interface FastEthernet0/3, changed state to up
+2026-12-11 07:31:13,109 [INFO] NEW d749ac48c791c6dbb151 | SW2 | %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/3, changed state to up
+2026-12-11 07:31:19,122 [INFO] NEW e4d231ed75070b474901 | SW2 | %SYS-5-CONFIG_I: Configured from console by console
+2026-12-11 07:36:17,860 [INFO] Ctrl+C received
+2026-12-11 07:36:17,861 [INFO] collector stopped | new=37 duplicates=0 failed=0
