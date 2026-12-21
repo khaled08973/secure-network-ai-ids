@@ -1,0 +1,33 @@
+column,type,source,description
+record_id,string,collector,"Unique id of the Syslog record (hash of time, host, priority, message)."
+session,string,test_sessions.csv,"Test session (S1, S2, ...). N/A if outside every window."
+scenario,string,test_sessions.csv,normal / rogue_pc / rogue_switch / outside.
+window_note,string,test_sessions.csv,Note written with mark.py (e.g. 'no port-security').
+run_id,string,derived,Date of collection; one Packet Tracer run (its clock restarts on reopen).
+collected_at,datetime,collector,Windows time when the collector saved the record.
+event_time,datetime,Syslog server,Time stamped by the Packet Tracer Syslog server.
+event_time_valid,bool,derived,False if the server time could not be parsed.
+latency_ms,int,collector,Delay between export in Packet Tracer and collection.
+origin,string,exporter,event = live; snapshot = re-exported when the module started.
+device,string,collector,R1 / SW1 / SW2 (from the sender IP).
+host_ip,string,Syslog server,IP address that sent the message.
+facility,string,parsed,"Cisco facility, e.g. LINK, PORT_SECURITY."
+severity,int,parsed,Cisco severity 0 (worst) .. 7.
+mnemonic,string,parsed,"Cisco mnemonic, e.g. PSECURE_VIOLATION."
+event_type,string,parsed,"facility-mnemonic, e.g. LINK-UPDOWN."
+interface,string,parsed,Interface named in the message; short forms (0/3) kept as written.
+interface_type,string,parsed,FastEthernet / Serial / ... / short_form / N/A.
+link_state,string,parsed,up / down / admin_down / N/A.
+mac_in_message,string,parsed,"MAC address in the message (port-security events), else N/A."
+has_mac,int,feature,1 if the message contains a MAC address.
+is_security_event,int,feature,"1 for PSECURE_VIOLATION, BLOCK_BPDUGUARD or ERR_DISABLE."
+secs_since_prev_device,float,feature,Seconds since the previous event of the same device (3600 if none).
+secs_since_prev_same_type,float,feature,Seconds since the previous event of the same type on the same device (3600 if none).
+count_device_60s,int,feature,Events from the same device in the last 60 s (incl. this one).
+count_same_type_60s,int,feature,Events of the same type on the same device in the last 60 s.
+count_security_60s,int,feature,Security events on the same device in the last 60 s.
+message_text,string,parsed,Message body after the %FACILITY-SEV-MNEMONIC prefix.
+message,string,Syslog server,Original message as received.
+label,string,labeling,normal / suspicious / uncertain / unlabeled.
+label_basis,string,labeling,Why the label was given (evidence used).
+split,string,split,train / test / none (unlabeled or uncertain rows are not used).
