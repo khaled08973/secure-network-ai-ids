@@ -1,0 +1,329 @@
+{
+  "holdout": {
+    "Baseline 1 - majority class": {
+      "auc": "-",
+      "precision": 0.194,
+      "recall": 1.0,
+      "f1": 0.324,
+      "tn": 0,
+      "fp": 25,
+      "fn": 0,
+      "tp": 6,
+      "n": 31
+    },
+    "Baseline 2 - severity <= 3 rule": {
+      "auc": "-",
+      "precision": 1.0,
+      "recall": 0.833,
+      "f1": 0.909,
+      "tn": 25,
+      "fp": 0,
+      "fn": 1,
+      "tp": 5,
+      "n": 31
+    },
+    "Random Forest (all features)": {
+      "auc": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tn": 25,
+      "fp": 0,
+      "fn": 0,
+      "tp": 6,
+      "n": 31
+    },
+    "Random Forest (behaviour only)": {
+      "auc": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tn": 25,
+      "fp": 0,
+      "fn": 0,
+      "tp": 6,
+      "n": 31
+    },
+    "Isolation Forest (normal-only)": {
+      "auc": 0.82,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tn": 24,
+      "fp": 1,
+      "fn": 6,
+      "tp": 0,
+      "n": 31
+    }
+  },
+  "leave_one_session_out": {
+    "Baseline 1 - majority class": [
+      {
+        "test_session": "S1",
+        "auc": "-",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tn": 4,
+        "fp": 0,
+        "fn": 211,
+        "tp": 0,
+        "n": 215
+      },
+      {
+        "test_session": "S2",
+        "auc": "-",
+        "precision": 0.182,
+        "recall": 1.0,
+        "f1": 0.308,
+        "tn": 0,
+        "fp": 27,
+        "fn": 0,
+        "tp": 6,
+        "n": 33
+      },
+      {
+        "test_session": "S3",
+        "auc": "-",
+        "precision": 0.194,
+        "recall": 1.0,
+        "f1": 0.324,
+        "tn": 0,
+        "fp": 25,
+        "fn": 0,
+        "tp": 6,
+        "n": 31
+      },
+      {
+        "test_session": "S4",
+        "auc": "-",
+        "precision": 0.194,
+        "recall": 1.0,
+        "f1": 0.324,
+        "tn": 0,
+        "fp": 25,
+        "fn": 0,
+        "tp": 6,
+        "n": 31
+      }
+    ],
+    "Baseline 2 - severity <= 3 rule": [
+      {
+        "test_session": "S1",
+        "auc": "-",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tn": 4,
+        "fp": 0,
+        "fn": 0,
+        "tp": 211,
+        "n": 215
+      },
+      {
+        "test_session": "S2",
+        "auc": "-",
+        "precision": 1.0,
+        "recall": 0.833,
+        "f1": 0.909,
+        "tn": 27,
+        "fp": 0,
+        "fn": 1,
+        "tp": 5,
+        "n": 33
+      },
+      {
+        "test_session": "S3",
+        "auc": "-",
+        "precision": 1.0,
+        "recall": 0.833,
+        "f1": 0.909,
+        "tn": 25,
+        "fp": 0,
+        "fn": 1,
+        "tp": 5,
+        "n": 31
+      },
+      {
+        "test_session": "S4",
+        "auc": "-",
+        "precision": 1.0,
+        "recall": 0.833,
+        "f1": 0.909,
+        "tn": 25,
+        "fp": 0,
+        "fn": 1,
+        "tp": 5,
+        "n": 31
+      }
+    ],
+    "Random Forest (all features)": [
+      {
+        "test_session": "S1",
+        "auc": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tn": 4,
+        "fp": 0,
+        "fn": 0,
+        "tp": 211,
+        "n": 215
+      },
+      {
+        "test_session": "S2",
+        "auc": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tn": 27,
+        "fp": 0,
+        "fn": 0,
+        "tp": 6,
+        "n": 33
+      },
+      {
+        "test_session": "S3",
+        "auc": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tn": 25,
+        "fp": 0,
+        "fn": 0,
+        "tp": 6,
+        "n": 31
+      },
+      {
+        "test_session": "S4",
+        "auc": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tn": 25,
+        "fp": 0,
+        "fn": 0,
+        "tp": 6,
+        "n": 31
+      }
+    ],
+    "Random Forest (behaviour only)": [
+      {
+        "test_session": "S1",
+        "auc": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tn": 4,
+        "fp": 0,
+        "fn": 0,
+        "tp": 211,
+        "n": 215
+      },
+      {
+        "test_session": "S2",
+        "auc": 0.907,
+        "precision": 0.455,
+        "recall": 0.833,
+        "f1": 0.588,
+        "tn": 21,
+        "fp": 6,
+        "fn": 1,
+        "tp": 5,
+        "n": 33
+      },
+      {
+        "test_session": "S3",
+        "auc": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tn": 25,
+        "fp": 0,
+        "fn": 0,
+        "tp": 6,
+        "n": 31
+      },
+      {
+        "test_session": "S4",
+        "auc": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tn": 25,
+        "fp": 0,
+        "fn": 0,
+        "tp": 6,
+        "n": 31
+      }
+    ],
+    "Isolation Forest (normal-only)": [
+      {
+        "test_session": "S1",
+        "auc": 0.502,
+        "precision": 0.667,
+        "recall": 0.009,
+        "f1": 0.019,
+        "tn": 3,
+        "fp": 1,
+        "fn": 209,
+        "tp": 2,
+        "n": 215
+      },
+      {
+        "test_session": "S2",
+        "auc": 0.531,
+        "precision": 0.75,
+        "recall": 0.5,
+        "f1": 0.6,
+        "tn": 26,
+        "fp": 1,
+        "fn": 3,
+        "tp": 3,
+        "n": 33
+      },
+      {
+        "test_session": "S3",
+        "auc": 0.773,
+        "precision": 0.333,
+        "recall": 0.167,
+        "f1": 0.222,
+        "tn": 23,
+        "fp": 2,
+        "fn": 5,
+        "tp": 1,
+        "n": 31
+      },
+      {
+        "test_session": "S4",
+        "auc": 0.82,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tn": 24,
+        "fp": 1,
+        "fn": 6,
+        "tp": 0,
+        "n": 31
+      }
+    ]
+  },
+  "uncertain_rows": {
+    "count": 76,
+    "flagged_by_rf": 2
+  },
+  "feature_importance": {
+    "event_type": 0.1687,
+    "count_security_60s": 0.1597,
+    "severity": 0.1395,
+    "is_security_event": 0.1369,
+    "has_mac": 0.1303,
+    "secs_since_prev_same_type": 0.0737,
+    "count_same_type_60s": 0.0662,
+    "count_device_60s": 0.0558,
+    "link_state": 0.0353,
+    "secs_since_prev_device": 0.0186,
+    "interface_type": 0.0083,
+    "device": 0.007
+  }
+}
