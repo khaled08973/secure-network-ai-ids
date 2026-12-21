@@ -1,0 +1,303 @@
+{
+  "generated": "2026-12-11T07:33:08",
+  "test_sessions": [
+    "S5",
+    "S6"
+  ],
+  "model_trained_on": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+  ],
+  "threshold": 0.5,
+  "tests": [
+    {
+      "id": "T1",
+      "test": "Automated collection",
+      "criterion": "every test record came from the PT script -> JSON -> collector chain (origin=event)",
+      "result": "87/87 records",
+      "status": "PASS"
+    },
+    {
+      "id": "T2",
+      "test": "Collection latency (PT export -> CSV)",
+      "criterion": "95th percentile <= 2000 ms",
+      "result": "median 502 ms, p95 977 ms, max 999 ms",
+      "status": "PASS"
+    },
+    {
+      "id": "T3",
+      "test": "No duplicate records in raw_syslog.csv",
+      "criterion": "0 duplicate record_id and 0 duplicate content",
+      "result": "0 duplicate ids, 0 duplicate contents (whole file, 495 records)",
+      "status": "PASS"
+    },
+    {
+      "id": "T4",
+      "test": "IDS coverage",
+      "criterion": "every record of the test period scored once; no prediction without a record",
+      "result": "87/87 scored, 0 missed, 0 orphan",
+      "status": "PASS"
+    },
+    {
+      "id": "T5",
+      "test": "No duplicate predictions or alerts",
+      "criterion": "0 duplicates; every alert = one non-repeat suspicious prediction",
+      "result": "0 duplicate predictions, 0 duplicate alerts, 0 inconsistencies",
+      "status": "PASS"
+    },
+    {
+      "id": "T6",
+      "test": "Restart without re-processing",
+      "criterion": "after a restart nothing is scored twice",
+      "result": "4 runs in ids.log (last run still running); state carried over in 3/3 restarts; 0 records scored twice; restart at 2026-12-11 06:22:32 resumed with 458 already processed",
+      "status": "PASS"
+    },
+    {
+      "id": "T7",
+      "test": "Detection delay (PT export -> alert)",
+      "criterion": "every alert within 5000 ms",
+      "result": "median 1088 ms, max 1569 ms (6 alerts)",
+      "status": "PASS"
+    },
+    {
+      "id": "T8",
+      "test": "Alert flood control",
+      "criterion": "no identical alert repeated within 60 s",
+      "result": "12 suspicious events -> 6 alerts + 6 repeats logged; 0 too-close duplicates",
+      "status": "PASS"
+    },
+    {
+      "id": "T9",
+      "test": "Live = offline (no training/serving skew)",
+      "criterion": "same decisions when the whole file is re-scored at once",
+      "result": "87 events, 0 different decisions, max score difference 0.0000",
+      "status": "PASS"
+    },
+    {
+      "id": "T10",
+      "test": "No false alarm on normal events",
+      "criterion": "0 normal events flagged",
+      "result": "0 of 39 normal events flagged",
+      "status": "PASS"
+    },
+    {
+      "id": "T11",
+      "test": "No missed attack evidence",
+      "criterion": "every suspicious event flagged",
+      "result": "12 of 12 suspicious events flagged",
+      "status": "PASS"
+    },
+    {
+      "id": "T12",
+      "test": "Collector restart without data loss",
+      "criterion": "events produced while the collector was stopped are collected after restart, once",
+      "result": "2 buffered event(s) recovered after up to 1692 s, 2 scored by the IDS, 0 duplicates",
+      "status": "PASS"
+    }
+  ],
+  "summary": {
+    "pass": 12,
+    "fail": 0,
+    "other": 0
+  },
+  "ids_event_level": {
+    "tp": 12,
+    "fp": 0,
+    "fn": 0,
+    "tn": 39,
+    "n": 51,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "accuracy": 1.0,
+    "false_positive_rate": 0.0
+  },
+  "baseline2_same_events": {
+    "tp": 10,
+    "fp": 1,
+    "fn": 2,
+    "tn": 38,
+    "n": 51,
+    "precision": 0.9090909090909091,
+    "recall": 0.8333333333333334,
+    "f1": 0.8695652173913043,
+    "accuracy": 0.9411764705882353,
+    "false_positive_rate": 0.02564102564102564
+  },
+  "score_separation": {
+    "min_suspicious_score": 0.8609,
+    "max_normal_score": 0.2253,
+    "max_uncertain_score": 0.2789
+  },
+  "counts": {
+    "test_events": 87,
+    "labeled": 51,
+    "uncertain": 32,
+    "unlabeled": 4,
+    "uncertain_flagged": 0,
+    "unlabeled_flagged": 0,
+    "history_records_not_rescored": 408,
+    "pending_after_stop": 0
+  },
+  "collection_latency": {
+    "median_ms": 502.0,
+    "p95_ms": 977.4,
+    "max_ms": 999.0
+  },
+  "detection_delay": {
+    "csv_to_alert_max_ms": 919.0,
+    "end_to_end_median_ms": 1087.5,
+    "end_to_end_max_ms": 1569.0
+  },
+  "consistency": {
+    "compared": 87,
+    "max_abs_score_diff": 4.9275362318856875e-05,
+    "decision_flips": 0
+  },
+  "attacks_detected": 4,
+  "attacks_total": 4,
+  "incidents": [
+    {
+      "session": "S5",
+      "scenario": "normal",
+      "window": "05:55:18-06:02:56",
+      "events": 24,
+      "suspicious_events": 0,
+      "flagged": 0,
+      "alerts": 0,
+      "repeats": 0,
+      "detected": "n/a (normal)",
+      "alerted_types": "none (correct)"
+    },
+    {
+      "session": "S5",
+      "scenario": "rogue_pc",
+      "window": "06:03:22-06:08:07",
+      "events": 8,
+      "suspicious_events": 4,
+      "flagged": 4,
+      "alerts": 1,
+      "repeats": 3,
+      "detected": "yes",
+      "first_evidence": "06:05:21",
+      "first_alert": "06:05:21",
+      "evidence_to_alert_s": 0.6,
+      "alerted_types": "PORT_SECURITY-PSECURE_VIOLATION"
+    },
+    {
+      "session": "S5",
+      "scenario": "rogue_switch",
+      "window": "06:10:45-06:21:35",
+      "events": 17,
+      "suspicious_events": 2,
+      "flagged": 2,
+      "alerts": 2,
+      "repeats": 0,
+      "detected": "yes",
+      "first_evidence": "06:15:47",
+      "first_alert": "06:15:48",
+      "evidence_to_alert_s": 0.81,
+      "alerted_types": "PM-ERR_DISABLE, SPANTREE-BLOCK_BPDUGUARD"
+    },
+    {
+      "session": "S6",
+      "scenario": "normal",
+      "window": "07:15:32-07:17:37",
+      "events": 10,
+      "suspicious_events": 0,
+      "flagged": 0,
+      "alerts": 0,
+      "repeats": 0,
+      "detected": "n/a (normal)",
+      "alerted_types": "none (correct)"
+    },
+    {
+      "session": "S6",
+      "scenario": "rogue_pc",
+      "window": "07:18:04-07:25:49",
+      "events": 12,
+      "suspicious_events": 4,
+      "flagged": 4,
+      "alerts": 1,
+      "repeats": 3,
+      "detected": "yes",
+      "first_evidence": "07:23:51",
+      "first_alert": "07:23:52",
+      "evidence_to_alert_s": 0.92,
+      "alerted_types": "PORT_SECURITY-PSECURE_VIOLATION"
+    },
+    {
+      "session": "S6",
+      "scenario": "rogue_switch",
+      "window": "07:26:27-07:31:37",
+      "events": 12,
+      "suspicious_events": 2,
+      "flagged": 2,
+      "alerts": 2,
+      "repeats": 0,
+      "detected": "yes",
+      "first_evidence": "07:27:27",
+      "first_alert": "07:27:28",
+      "evidence_to_alert_s": 0.24,
+      "alerted_types": "PM-ERR_DISABLE, SPANTREE-BLOCK_BPDUGUARD"
+    }
+  ],
+  "ids_runs": [
+    {
+      "started": "2026-12-11 05:49:50",
+      "already_processed": 408,
+      "first_run_baseline": 408,
+      "processed": 0,
+      "alerts": 0,
+      "repeats": 0,
+      "stopped": "2026-12-11 05:50:20"
+    },
+    {
+      "started": "2026-12-11 05:50:28",
+      "already_processed": 408,
+      "first_run_baseline": null,
+      "processed": 50,
+      "alerts": 3,
+      "repeats": 3,
+      "stopped": "2026-12-11 06:22:22"
+    },
+    {
+      "started": "2026-12-11 06:22:32",
+      "already_processed": 458,
+      "first_run_baseline": null,
+      "processed": 0,
+      "alerts": 0,
+      "repeats": 0,
+      "stopped": "2026-12-11 06:23:04"
+    },
+    {
+      "started": "2026-12-11 06:56:53",
+      "already_processed": 458,
+      "first_run_baseline": null,
+      "processed": null,
+      "alerts": null,
+      "repeats": null,
+      "stopped": null
+    }
+  ],
+  "offline_part15": {
+    "holdout": {
+      "auc": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tn": 25,
+      "fp": 0,
+      "fn": 0,
+      "tp": 6,
+      "n": 31
+    },
+    "loso_mean_f1": 1.0
+  },
+  "buffered_records": 2,
+  "notes": [
+    "S1/normal: 2 start marks -> earliest start used."
+  ]
+}
