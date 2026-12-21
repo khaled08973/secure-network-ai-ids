@@ -1,0 +1,56 @@
+{
+  "created": "2026-12-11T05:39:39",
+  "model": "RandomForestClassifier(n_estimators=200, min_samples_leaf=2, class_weight='balanced')",
+  "random_seed": 42,
+  "features_categorical": [
+    "device",
+    "event_type",
+    "interface_type",
+    "link_state"
+  ],
+  "features_numeric": [
+    "severity",
+    "has_mac",
+    "is_security_event",
+    "secs_since_prev_device",
+    "secs_since_prev_same_type",
+    "count_same_type_60s",
+    "count_device_60s",
+    "count_security_60s"
+  ],
+  "threshold": 0.5,
+  "alert_levels": {
+    "HIGH": 0.8,
+    "MEDIUM": 0.5
+  },
+  "trained_on_sessions": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+  ],
+  "evaluation": {
+    "holdout_train": [
+      "S1",
+      "S2",
+      "S3"
+    ],
+    "holdout_test": "S4",
+    "leave_one_session_out": [
+      "S1",
+      "S2",
+      "S3",
+      "S4"
+    ]
+  },
+  "training_rows": {
+    "normal": 81,
+    "suspicious": 229
+  },
+  "versions": {
+    "python": "3.11.9",
+    "scikit-learn": "1.9.1",
+    "pandas": "3.1.2",
+    "numpy": "2.4.6"
+  }
+}
